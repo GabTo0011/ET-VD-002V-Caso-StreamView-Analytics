@@ -1,0 +1,27 @@
+relationship a6583ea0-ac6c-44c1-b114-f84067263d7e
+	joinOnDateBehavior: datePartOnly
+	fromColumn: hechos_contenidos.fecha_incorporacion
+	toColumn: LocalDateTable_933ce4c5-7d42-45f1-ae28-44069eec0587.Date
+
+relationship AutoDetected_12a82ea9-b888-43b2-b5ca-ecaf771c72ac
+	crossFilteringBehavior: bothDirections
+	fromColumn: puente_genero.id_contenido
+	toColumn: hechos_contenidos.id_contenido
+
+relationship AutoDetected_f9ec9c1a-52cb-4ba7-b4e8-4e234505a730
+	crossFilteringBehavior: bothDirections
+	fromColumn: puente_pais.id_contenido
+	toColumn: hechos_contenidos.id_contenido
+
+relationship AutoDetected_c3d6baeb-f896-4cd9-b270-1da58bbebd0b
+	fromColumn: hechos_contenidos.codigo_idioma
+	toColumn: dim_idioma.codigo_idioma
+
+relationship AutoDetected_3eb8d67f-bfb7-4694-bc54-2ffea647f3d9
+	fromColumn: puente_genero.id_genero
+	toColumn: dim_genero.id_genero
+
+relationship AutoDetected_ca84e7e1-8b84-45ba-92f0-f2609121c65e
+	fromColumn: puente_pais.id_pais
+	toColumn: dim_pais.id_pais
+

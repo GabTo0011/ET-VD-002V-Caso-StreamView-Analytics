@@ -1,0 +1,50 @@
+table Metrica
+	lineageTag: 88fde59d-519e-4ca3-8da3-3c0d39f21ac9
+
+	column Metrica
+		lineageTag: cf29d94a-8f9a-4d2b-bd0d-9c3a4269ced6
+		summarizeBy: none
+		sourceColumn: [Value1]
+		sortByColumn: 'Metrica Orden'
+
+		relatedColumnDetails
+			groupByColumn: 'Metrica Campos'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Metrica Campos'
+		isHidden
+		lineageTag: 1e7246f9-d135-4b44-ab86-8b973249d85b
+		summarizeBy: none
+		sourceColumn: [Value2]
+		sortByColumn: 'Metrica Orden'
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 3,
+				  "kind": 2
+				}
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Metrica Orden'
+		isHidden
+		formatString: 0
+		lineageTag: 0ac9f750-5dca-4fd7-a5d5-fd04f8c61218
+		summarizeBy: sum
+		sourceColumn: [Value3]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Metrica = calculated
+		mode: import
+		source =
+				{
+				    ("Puntuación Promedio", NAMEOF('_Medidas'[Puntuación Promedio]), 0),
+				    ("Popularidad Mediana", NAMEOF('_Medidas'[Popularidad Mediana]), 1),
+				    ("Votos Promedio por Título", NAMEOF('_Medidas'[Votos Promedio por Título]), 2),
+				    ("% Sin Votos", NAMEOF('_Medidas'[% Sin Votos]), 3)
+				}
+
+	annotation PBI_Id = 1ce2f10ec99b4e2bbc05f0eb29243c64
+

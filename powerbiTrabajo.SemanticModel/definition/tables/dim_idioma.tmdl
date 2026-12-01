@@ -1,0 +1,43 @@
+table dim_idioma
+	lineageTag: b87fd907-b7bc-4e2f-a599-87f877e96032
+
+	column codigo_idioma
+		dataType: string
+		isHidden
+		lineageTag: d9e3b23b-0bad-4085-9957-abe2084c3c78
+		summarizeBy: none
+		sourceColumn: codigo_idioma
+
+		annotation SummarizationSetBy = User
+
+	column idioma
+		dataType: string
+		lineageTag: 37980ce4-c0b2-4446-b4a3-ab26494ab1b7
+		summarizeBy: none
+		sourceColumn: idioma
+
+		annotation SummarizationSetBy = User
+
+	column grupo_idioma
+		dataType: string
+		lineageTag: 6ab4c17d-dd9b-4bcb-93f6-86b5a0fb6deb
+		summarizeBy: none
+		sourceColumn: grupo_idioma
+
+		annotation SummarizationSetBy = User
+
+	partition dim_idioma = m
+		mode: import
+		source =
+				let
+				    Origen = fnLeerCsv("dim_idioma.csv"),
+				    Tipos = Table.TransformColumnTypes(Origen, {
+				        {"codigo_idioma", type text}, {"idioma", type text}, {"grupo_idioma", type text}
+				    }, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

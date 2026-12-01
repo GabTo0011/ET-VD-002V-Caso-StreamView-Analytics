@@ -1,0 +1,130 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "f87d82b626b10f4a06f4",
+  "position": {
+    "x": 751.42857142857144,
+    "y": 257.14285714285717,
+    "z": 15000,
+    "height": 450.00000000000006,
+    "width": 408.57142857142861,
+    "tabOrder": 15000
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Columns": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "hechos_contenidos"
+                    }
+                  },
+                  "Property": "tipo"
+                }
+              },
+              "queryRef": "hechos_contenidos.tipo",
+              "nativeQueryRef": "tipo",
+              "active": true,
+              "displayName": "Tipo"
+            }
+          ]
+        },
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_genero"
+                    }
+                  },
+                  "Property": "genero_agrupado"
+                }
+              },
+              "queryRef": "dim_genero.genero_agrupado",
+              "nativeQueryRef": "genero_agrupado",
+              "active": true,
+              "displayName": "Género"
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Puntuación Promedio"
+                }
+              },
+              "queryRef": "_Medidas.Puntuación Promedio",
+              "nativeQueryRef": "Puntuación Promedio"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "dim_genero"
+                  }
+                },
+                "Property": "genero_agrupado"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Matriz de puntuación promedio por género y tipo'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Puntuación promedio por género y tipo'"
+                }
+              }
+            },
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

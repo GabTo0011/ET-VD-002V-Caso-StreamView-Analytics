@@ -1,0 +1,453 @@
+table _Medidas
+	lineageTag: 01e4fb73-7da0-403a-ba21-5a39300df27c
+
+	measure 'Total Títulos' = DISTINCTCOUNT ( hechos_contenidos[id_contenido] )
+		formatString: #,0
+		displayFolder: 01 Catálogo
+		lineageTag: 5be36554-4ed9-4d12-9e8e-1584060b338c
+
+	measure Películas = CALCULATE ( [Total Títulos], hechos_contenidos[tipo] = "Película" )
+		formatString: #,0
+		displayFolder: 01 Catálogo
+		lineageTag: 4ab1c01b-83df-455f-8143-41ab4604211b
+
+	measure Series = CALCULATE ( [Total Títulos], hechos_contenidos[tipo] = "Serie" )
+		formatString: #,0
+		displayFolder: 01 Catálogo
+		lineageTag: b6eca055-f590-4443-95f0-de7bd44cc6a6
+
+	measure '% Películas' = DIVIDE ( [Películas], [Total Títulos] )
+		formatString: 0.0\ %;-0.0\ %;0.0\ %
+		displayFolder: 01 Catálogo
+		lineageTag: 27247aef-0ca0-427c-b211-6fa58e771338
+
+	measure 'Títulos con Votos' = CALCULATE ( [Total Títulos], hechos_contenidos[tiene_votos] = 1 )
+		formatString: #,0
+		displayFolder: 01 Catálogo
+		lineageTag: 9e20f123-97c4-4cc4-9dd4-710bc6c01b81
+
+	measure 'Títulos sin Votos' = CALCULATE ( [Total Títulos], hechos_contenidos[tiene_votos] = 0 )
+		formatString: #,0
+		displayFolder: 01 Catálogo
+		lineageTag: 3fe4d6ff-8241-4720-b889-71a29d80a867
+
+	measure '% Sin Votos' = DIVIDE ( [Títulos sin Votos], [Total Títulos] )
+		formatString: 0.0\ %;-0.0\ %;0.0\ %
+		displayFolder: 01 Catálogo
+		lineageTag: a47e7b09-472a-476b-ac92-7509dea69b08
+
+	measure Idiomas = DISTINCTCOUNT ( hechos_contenidos[codigo_idioma] )
+		formatString: #,0
+		displayFolder: 01 Catálogo
+		lineageTag: b0244b65-dd6b-4468-b855-0b0cdcdebc32
+
+	measure 'Países con Contenido' =
+			CALCULATE (
+			    DISTINCTCOUNT ( puente_pais[id_pais] ),
+			    dim_pais[pais] <> "Sin información"
+			)
+		formatString: #,0
+		displayFolder: 01 Catálogo
+		lineageTag: 3d1873ef-eb73-4852-abb4-8651f9eefdcd
+
+	measure '% Contenido en Inglés' =
+			DIVIDE (
+			    CALCULATE ( [Total Títulos], hechos_contenidos[codigo_idioma] = "en" ),
+			    [Total Títulos]
+			)
+		formatString: 0.0\ %;-0.0\ %;0.0\ %
+		displayFolder: 01 Catálogo
+		lineageTag: 82cfb5ab-52e6-4252-bc2a-7ca85309b7ba
+
+	measure 'Puntuación Promedio' = AVERAGE ( hechos_contenidos[puntuacion_promedio] )
+		formatString: 0.00
+		displayFolder: 02 Valoración
+		lineageTag: 48bb81e0-a559-4c2a-8d1b-a7267c3631d7
+
+	measure 'Puntuación Ponderada' =
+			DIVIDE (
+			    SUMX (
+			        hechos_contenidos,
+			        hechos_contenidos[puntuacion_promedio] * hechos_contenidos[cantidad_votos]
+			    ),
+			    SUM ( hechos_contenidos[cantidad_votos] )
+			)
+		formatString: 0.00
+		displayFolder: 02 Valoración
+		lineageTag: 3e3bb138-7ac7-406e-85fe-ff53c755e81e
+
+	measure 'Total Votos' = SUM ( hechos_contenidos[cantidad_votos] )
+		formatString: #,0
+		displayFolder: 02 Valoración
+		lineageTag: 7e309d39-18a8-4be5-9a3c-8530c4e7b375
+
+	measure 'Votos Promedio por Título' = DIVIDE ( [Total Votos], [Total Títulos] )
+		formatString: #,0
+		displayFolder: 02 Valoración
+		lineageTag: d9166cfc-369b-46c7-b1c2-fe5b72e05106
+
+	measure 'Títulos Destacados' = CALCULATE ( [Total Títulos], hechos_contenidos[es_destacado] = 1 )
+		formatString: #,0
+		displayFolder: 02 Valoración
+		lineageTag: 7225d35f-ff24-47db-bf22-87745012f5ea
+
+	measure '% Destacados' = DIVIDE ( [Títulos Destacados], [Total Títulos] )
+		formatString: 0.0\ %;-0.0\ %;0.0\ %
+		displayFolder: 02 Valoración
+		lineageTag: 0e62cf1c-fa8e-4fa1-861b-b2c4a4fecc4f
+
+	measure 'Popularidad Mediana' = MEDIAN ( hechos_contenidos[popularidad] )
+		formatString: 0.0
+		displayFolder: 02 Valoración
+		lineageTag: 01314869-a49f-4fec-9f6c-f381abedd8b7
+
+	measure 'Popularidad Promedio' = AVERAGE ( hechos_contenidos[popularidad] )
+		formatString: 0.0
+		displayFolder: 02 Valoración
+		lineageTag: 709aa98c-1827-440c-b95d-1d3086a95a74
+
+	measure 'Películas con Finanzas' = CALCULATE ( [Total Títulos], hechos_contenidos[tiene_finanzas] = 1 )
+		formatString: #,0
+		displayFolder: 03 Rentabilidad
+		lineageTag: 04c1d6e6-6b09-424d-9bb9-95f334a54703
+
+	measure 'Presupuesto Total' = CALCULATE ( SUM ( hechos_contenidos[presupuesto_usd] ), hechos_contenidos[tiene_finanzas] = 1 )
+		formatString: \$#,0;-\$#,0;\$#,0
+		displayFolder: 03 Rentabilidad
+		lineageTag: 7d55e80a-4efa-4672-af13-1695bcd40ed8
+
+	measure 'Ingresos Totales' = CALCULATE ( SUM ( hechos_contenidos[ingresos_usd] ), hechos_contenidos[tiene_finanzas] = 1 )
+		formatString: \$#,0;-\$#,0;\$#,0
+		displayFolder: 03 Rentabilidad
+		lineageTag: 42ffe0d0-f6d1-464a-8a8b-a360800f349f
+
+	measure 'ROI Agregado' = DIVIDE ( [Ingresos Totales] - [Presupuesto Total], [Presupuesto Total] )
+		formatString: 0.0\ %;-0.0\ %;0.0\ %
+		displayFolder: 03 Rentabilidad
+		lineageTag: c9e32c77-3f27-41a2-87d3-988e073fc945
+
+	measure 'ROI Mediano' = CALCULATE ( MEDIAN ( hechos_contenidos[roi] ), hechos_contenidos[tiene_finanzas] = 1 )
+		formatString: 0.0\ %;-0.0\ %;0.0\ %
+		displayFolder: 03 Rentabilidad
+		lineageTag: b25eab97-3079-4da7-aa17-963aa6710873
+
+	measure '% Películas Rentables' =
+			DIVIDE (
+			    CALCULATE ( [Total Títulos], hechos_contenidos[es_rentable] = 1 ),
+			    [Películas con Finanzas]
+			)
+		formatString: 0.0\ %;-0.0\ %;0.0\ %
+		displayFolder: 03 Rentabilidad
+		lineageTag: 44aab487-b3e9-4bbc-9c3e-d2bd5d0afba4
+
+	measure 'Brecha Puntuación Series vs Películas' =
+			CALCULATE ( [Puntuación Promedio], hechos_contenidos[tipo] = "Serie" )
+			    - CALCULATE ( [Puntuación Promedio], hechos_contenidos[tipo] = "Película" )
+		formatString: +0.00;-0.00;0.00
+		displayFolder: 04 Comparativos
+		lineageTag: b18123d1-e703-4253-b700-80f723d0726c
+
+	measure 'Ratio Votos Película vs Serie' =
+			DIVIDE (
+			    CALCULATE ( [Votos Promedio por Título], hechos_contenidos[tipo] = "Película" ),
+			    CALCULATE ( [Votos Promedio por Título], hechos_contenidos[tipo] = "Serie" )
+			)
+		formatString: 0.0
+		displayFolder: 04 Comparativos
+		lineageTag: 68569a54-9be1-4abb-beab-70dfdf0e7ebf
+
+	measure 'Top N Valor' = SELECTEDVALUE ( 'Top N'[Top N], 10 )
+		formatString: 0
+		displayFolder: 04 Comparativos
+		lineageTag: 1cca088c-95bd-440b-bde7-3368c64d3a3c
+
+	measure 'Ranking Género' =
+			RANKX (
+			    ALLSELECTED ( dim_genero[genero_agrupado] ),
+			    [Total Títulos],
+			    ,
+			    DESC,
+			    DENSE
+			)
+		formatString: 0
+		displayFolder: 04 Comparativos
+		lineageTag: 1211feb5-dab7-4c09-b761-8484bafd5ab7
+
+	measure 'Género Líder' =
+			MAXX (
+			    TOPN (
+			        1,
+			        FILTER ( VALUES ( dim_genero[genero_agrupado] ), dim_genero[genero_agrupado] <> "Sin clasificar" ),
+			        [Total Títulos], DESC
+			    ),
+			    dim_genero[genero_agrupado]
+			)
+		displayFolder: 04 Comparativos
+		lineageTag: 92d35c05-ada7-4365-a658-3e6de6f069ba
+
+	measure 'Género Mejor Valorado' =
+			VAR Tabla =
+			    FILTER (
+			        ADDCOLUMNS (
+			            VALUES ( dim_genero[genero_agrupado] ),
+			            "@p", [Puntuación Promedio],
+			            "@n", [Títulos con Votos]
+			        ),
+			        [@n] >= 100 && dim_genero[genero_agrupado] <> "Sin clasificar"
+			    )
+			RETURN
+			    MAXX ( TOPN ( 1, Tabla, [@p], DESC ), dim_genero[genero_agrupado] )
+		displayFolder: 04 Comparativos
+		lineageTag: 1e2f647b-baab-4932-a81d-42b8cee5a6d0
+
+	measure 'País Líder' =
+			MAXX (
+			    TOPN (
+			        1,
+			        FILTER ( VALUES ( dim_pais[pais] ), dim_pais[pais] <> "Sin información" ),
+			        [Total Títulos], DESC
+			    ),
+			    dim_pais[pais]
+			)
+		displayFolder: 04 Comparativos
+		lineageTag: 66674fe3-8763-41eb-a690-e0544aa51f15
+
+	measure 'Idioma Líder no Inglés' =
+			MAXX (
+			    TOPN (
+			        1,
+			        FILTER ( VALUES ( dim_idioma[idioma] ), dim_idioma[idioma] <> "Inglés" ),
+			        [Total Títulos], DESC
+			    ),
+			    dim_idioma[idioma]
+			)
+		displayFolder: 04 Comparativos
+		lineageTag: 5eb2da9d-a4cc-4ce7-b14c-245100101c9d
+
+	measure 'Texto Filtros' =
+			VAR Tipo =
+			    IF (
+			        ISFILTERED ( hechos_contenidos[tipo] ),
+			        CONCATENATEX ( VALUES ( hechos_contenidos[tipo] ), hechos_contenidos[tipo], " + " ),
+			        "Películas y series"
+			    )
+			VAR Anios =
+			    MIN ( hechos_contenidos[anio_estreno] ) & "–" & MAX ( hechos_contenidos[anio_estreno] )
+			VAR Genero =
+			    IF (
+			        ISFILTERED ( dim_genero[genero_agrupado] ),
+			        " · " & CONCATENATEX ( VALUES ( dim_genero[genero_agrupado] ), dim_genero[genero_agrupado], ", " ),
+			        ""
+			    )
+			RETURN
+			    Tipo & " · " & Anios & Genero & " · " & FORMAT ( [Total Títulos], "#,0" ) & " títulos"
+		displayFolder: 05 UX
+		lineageTag: 6e615db0-ee2d-43cd-b551-b69ed5a3d125
+
+	measure 'Hallazgo Puntuación' =
+			VAR S = CALCULATE ( [Puntuación Promedio], hechos_contenidos[tipo] = "Serie" )
+			VAR P = CALCULATE ( [Puntuación Promedio], hechos_contenidos[tipo] = "Película" )
+			RETURN
+			    IF (
+			        ISBLANK ( S ) || ISBLANK ( P ),
+			        "Sin datos suficientes para comparar.",
+			        "Las series puntúan " & FORMAT ( ABS ( S - P ), "0.00" ) & " pts "
+			            & IF ( S >= P, "más", "menos" ) & " que las películas ("
+			            & FORMAT ( S, "0.00" ) & " vs " & FORMAT ( P, "0.00" ) & ")."
+			    )
+		displayFolder: 05 UX
+		lineageTag: 1e5bd340-72c3-4e40-8b6d-ee7049ebcd80
+
+	measure 'Hallazgo Engagement' =
+			VAR R = [Ratio Votos Película vs Serie]
+			RETURN
+			    IF (
+			        ISBLANK ( R ),
+			        "Sin datos suficientes para comparar.",
+			        "Una película recibe " & FORMAT ( R, "0.0" )
+			            & " veces más votos que una serie: las series gustan más, pero generan menos interacción."
+			    )
+		displayFolder: 05 UX
+		lineageTag: 2173a772-e8ed-428f-9ab5-3d7f226eb1a2
+
+	measure 'Hallazgo Sin Votos' =
+			VAR S = CALCULATE ( [% Sin Votos], hechos_contenidos[tipo] = "Serie" )
+			VAR P = CALCULATE ( [% Sin Votos], hechos_contenidos[tipo] = "Película" )
+			RETURN
+			    FORMAT ( S, "0%" ) & " de las series no tiene ni un voto (vs "
+			        & FORMAT ( P, "0%" ) & " de las películas): contenido invisible para el usuario."
+		displayFolder: 05 UX
+		lineageTag: 8902752f-1917-41d3-b6d8-ec8918693768
+
+	measure 'Color Barra Género' =
+			VAR MaxSel =
+			    MAXX ( ALLSELECTED ( dim_genero[genero_agrupado] ), [Total Títulos] )
+			RETURN
+			    IF ( [Total Títulos] = MaxSel, "#4C3BCF", "#B9B3EE" )
+		displayFolder: 05 UX
+		lineageTag: a17d7ce8-5ffa-4c76-ad16-9eba56eca574
+
+	measure 'Color Puntuación' =
+			SWITCH (
+			    TRUE (),
+			    ISBLANK ( [Puntuación Promedio] ), "#8A8FA3",
+			    [Puntuación Promedio] >= 7, "#1E9E6A",
+			    [Puntuación Promedio] >= 6, "#E8A33D",
+			    "#D64550"
+			)
+		displayFolder: 05 UX
+		lineageTag: bddec51f-a995-48f8-a9d9-f279cd25139e
+
+	measure 'Ficha Título' = SELECTEDVALUE ( hechos_contenidos[titulo], "Selecciona un título" )
+		displayFolder: 06 Ficha
+		lineageTag: 0a6c90dd-1dbd-47b9-8f84-93ffd6b7dac5
+
+	measure 'Ficha Subtítulo' =
+			VAR T = SELECTEDVALUE ( hechos_contenidos[tipo] )
+			VAR A = SELECTEDVALUE ( hechos_contenidos[anio_estreno] )
+			VAR I =
+			    LOOKUPVALUE (
+			        dim_idioma[idioma],
+			        dim_idioma[codigo_idioma], SELECTEDVALUE ( hechos_contenidos[codigo_idioma] )
+			    )
+			RETURN
+			    IF ( ISBLANK ( T ), "", T & " · " & A & " · " & I )
+		displayFolder: 06 Ficha
+		lineageTag: beae2181-61e8-437e-b611-96d91119f540
+
+	measure 'Ficha Géneros' =
+			VAR G =
+			    CONCATENATEX (
+			        SUMMARIZE ( puente_genero, dim_genero[genero] ),
+			        dim_genero[genero], ", ", dim_genero[genero], ASC
+			    )
+			RETURN
+			    IF ( NOT HASONEVALUE ( hechos_contenidos[titulo] ), "", IF ( G = "", "Sin género registrado", G ) )
+		displayFolder: 06 Ficha
+		lineageTag: 3070a37b-7a72-4754-86a2-0183d6636e44
+
+	measure 'Ficha Países' =
+			VAR P =
+			    CONCATENATEX (
+			        SUMMARIZE ( puente_pais, dim_pais[pais] ),
+			        dim_pais[pais], ", ", dim_pais[pais], ASC
+			    )
+			RETURN
+			    IF ( NOT HASONEVALUE ( hechos_contenidos[titulo] ), "", IF ( P = "", "Sin país registrado", P ) )
+		displayFolder: 06 Ficha
+		lineageTag: e0e1f248-9264-48c0-9107-5883d42cebac
+
+	measure 'Ficha Descripción' = SELECTEDVALUE ( hechos_contenidos[descripcion], "" )
+		displayFolder: 06 Ficha
+		lineageTag: 5920e6bd-8c3f-4679-99a2-2410d256e3cc
+
+	measure 'Puntuación del Título' = IF ( HASONEVALUE ( hechos_contenidos[titulo] ), [Puntuación Promedio] )
+		formatString: 0.00
+		displayFolder: 06 Ficha
+		lineageTag: e4dacd1e-7f5e-42eb-ba91-dd2927ed98a4
+
+	measure 'Promedio de su Tipo' =
+			IF (
+			    HASONEVALUE ( hechos_contenidos[titulo] ),
+			    CALCULATE (
+			        [Puntuación Promedio],
+			        REMOVEFILTERS (),
+			        VALUES ( hechos_contenidos[tipo] )
+			    )
+			)
+		formatString: 0.00
+		displayFolder: 06 Ficha
+		lineageTag: e4547378-9fcb-4eae-af7c-34b154cd0ab6
+
+	measure 'Promedio de sus Géneros' =
+			VAR GenerosDelTitulo =
+			    SUMMARIZE ( puente_genero, dim_genero[genero_agrupado] )
+			RETURN
+			    IF (
+			        HASONEVALUE ( hechos_contenidos[titulo] ),
+			        CALCULATE ( [Puntuación Promedio], REMOVEFILTERS (), GenerosDelTitulo )
+			    )
+		formatString: 0.00
+		displayFolder: 06 Ficha
+		lineageTag: d08a3362-a9b8-482a-80f5-ab77a82fb79a
+
+	measure 'Mostrar en Top N' = IF ( [Ranking Género] <= [Top N Valor], 1, 0 )
+		formatString: 0
+		displayFolder: 04 Comparativos
+		lineageTag: 1af8c6b1-aba1-4595-acc6-0f0ac1314289
+
+	measure 'Nota Cobertura Financiera' =
+			VAR Con = [Películas con Finanzas]
+			VAR Tot =
+			    CALCULATE (
+			        [Total Títulos],
+			        REMOVEFILTERS ( hechos_contenidos[tiene_finanzas] ),
+			        hechos_contenidos[tipo] = "Película"
+			    )
+			RETURN
+			    "Basado en " & FORMAT ( Con, "#,0" ) & " de " & FORMAT ( Tot, "#,0" )
+			        & " películas (" & FORMAT ( DIVIDE ( Con, Tot ), "0.0%" )
+			        & ") con presupuesto e ingresos válidos (≥ USD 10.000)."
+		displayFolder: 07 Contexto
+		lineageTag: d83efb55-ba4e-4cc4-8a74-24296f7847ac
+
+	measure 'Nota Muestra Puntuación' = "Promedio de " & FORMAT ( [Títulos con Votos], "#,0" ) & " títulos con al menos 1 voto"
+		displayFolder: 07 Contexto
+		lineageTag: 0af00cca-4f6d-414d-8123-76693d6bb462
+
+	measure 'Presupuesto (mil M USD)' = DIVIDE ( [Presupuesto Total], 1e9 )
+		formatString: 0.0
+		displayFolder: 03 Rentabilidad
+		lineageTag: 72f44963-9460-4683-a95d-10cd5a425244
+
+	measure 'Ingresos (mil M USD)' = DIVIDE ( [Ingresos Totales], 1e9 )
+		formatString: 0.0
+		displayFolder: 03 Rentabilidad
+		lineageTag: 69726b24-04d6-43e6-aecd-86b430ed45d2
+
+	measure 'Ranking País' =
+			IF (
+			    ISBLANK ( [Total Títulos] ) || SELECTEDVALUE ( dim_pais[pais] ) = "Sin información",
+			    BLANK (),
+			    RANKX (
+			        FILTER ( ALLSELECTED ( dim_pais[pais] ), dim_pais[pais] <> "Sin información" ),
+			        [Total Títulos], , DESC, DENSE
+			    )
+			)
+		formatString: 0
+		displayFolder: 04 Comparativos
+		lineageTag: cba711f3-1bf0-44c9-93af-6d7fad49a808
+
+	measure 'Mostrar País Top 10' = IF ( NOT ISBLANK ( [Ranking País] ) && [Ranking País] <= 10, 1, 0 )
+		formatString: 0
+		displayFolder: 04 Comparativos
+		lineageTag: ea2ac4ea-e257-45d5-a34a-a2b5e3d22592
+
+	measure 'Ranking Ingresos' =
+			IF (
+			    ISBLANK ( [Ingresos Totales] ),
+			    BLANK (),
+			    RANKX ( ALLSELECTED ( hechos_contenidos[titulo] ), [Ingresos Totales], , DESC, DENSE )
+			)
+		formatString: 0
+		displayFolder: 03 Rentabilidad
+		lineageTag: 2533f898-dcdb-4dbd-9a00-fe7f12c1b37a
+
+	measure 'Mostrar Top 10 Ingresos' = IF ( NOT ISBLANK ( [Ranking Ingresos] ) && [Ranking Ingresos] <= 10, 1, 0 )
+		formatString: 0
+		displayFolder: 03 Rentabilidad
+		lineageTag: 1cd8e0d6-7f0d-40a2-9c68-d27ddd360796
+
+	partition _Medidas = m
+		mode: import
+		source =
+				let
+				  Origen = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [#"Columna 1" = _t]),
+				    #"Columnas quitadas" = Table.RemoveColumns(Origen,{"Columna 1"})
+				in
+				  #"Columnas quitadas"
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

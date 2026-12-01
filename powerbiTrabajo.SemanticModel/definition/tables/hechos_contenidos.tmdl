@@ -1,0 +1,257 @@
+table hechos_contenidos
+	lineageTag: d5c5a29a-a25f-4a28-a1e7-218ba32cb030
+
+	column id_contenido
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 71109e92-5ea8-4ee3-8974-837d39056c76
+		summarizeBy: none
+		sourceColumn: id_contenido
+
+		annotation SummarizationSetBy = User
+
+	column id_origen
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: e7bf9deb-8171-4f72-9e7f-70961040890d
+		summarizeBy: none
+		sourceColumn: id_origen
+
+		annotation SummarizationSetBy = User
+
+	column titulo
+		dataType: string
+		lineageTag: dbeaba7f-dd94-4766-8b39-960bb4eeacdd
+		summarizeBy: none
+		sourceColumn: titulo
+
+		annotation SummarizationSetBy = User
+
+	column anio_estreno
+		dataType: int64
+		formatString: 0
+		lineageTag: b5bc0984-a733-4d83-a988-335a22cc0efd
+		summarizeBy: none
+		sourceColumn: anio_estreno
+
+		annotation SummarizationSetBy = User
+
+	column fecha_incorporacion
+		dataType: dateTime
+		isHidden
+		formatString: Long Date
+		lineageTag: 7b096a93-8855-406c-976e-5853e1f02c97
+		summarizeBy: none
+		sourceColumn: fecha_incorporacion
+
+		variation Variación
+			isDefault
+			relationship: a6583ea0-ac6c-44c1-b114-f84067263d7e
+			defaultHierarchy: LocalDateTable_933ce4c5-7d42-45f1-ae28-44069eec0587.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column codigo_idioma
+		dataType: string
+		isHidden
+		lineageTag: a857745e-53d0-4067-a437-95cac67d7f13
+		summarizeBy: none
+		sourceColumn: codigo_idioma
+
+		annotation SummarizationSetBy = User
+
+	column descripcion
+		dataType: string
+		lineageTag: ed8574ce-fbc0-4e6d-9646-3bfd82bf51a1
+		summarizeBy: none
+		sourceColumn: descripcion
+
+		annotation SummarizationSetBy = User
+
+	column popularidad
+		dataType: double
+		formatString: #,0.0
+		lineageTag: af918504-1087-419a-ba4a-0546be92828d
+		summarizeBy: none
+		sourceColumn: popularidad
+
+		annotation SummarizationSetBy = User
+
+	column cantidad_votos
+		dataType: int64
+		formatString: #,0
+		lineageTag: 2b86b300-5b9d-4cb0-89f5-cd820b90d8c9
+		summarizeBy: none
+		sourceColumn: cantidad_votos
+
+		annotation SummarizationSetBy = User
+
+	column puntuacion_promedio
+		dataType: double
+		formatString: 0.00
+		lineageTag: 268fff68-4a55-40d9-a4be-c6ae28941929
+		summarizeBy: none
+		sourceColumn: puntuacion_promedio
+
+		annotation SummarizationSetBy = User
+
+	column presupuesto_usd
+		dataType: double
+		formatString: \$#,0;-\$#,0;\$#,0
+		lineageTag: 67b352b0-ef07-4e32-a5e4-e986a600cfe2
+		summarizeBy: none
+		sourceColumn: presupuesto_usd
+
+		annotation SummarizationSetBy = User
+
+	column ingresos_usd
+		dataType: double
+		formatString: \$#,0;-\$#,0;\$#,0
+		lineageTag: 55a1c2aa-d0cb-47b0-a72e-9db386a05c00
+		summarizeBy: none
+		sourceColumn: ingresos_usd
+
+		annotation SummarizationSetBy = User
+
+	column tipo
+		dataType: string
+		lineageTag: 37246c0a-473f-4ef3-95e6-77b9866e0526
+		summarizeBy: none
+		sourceColumn: tipo
+
+		annotation SummarizationSetBy = User
+
+	column tiene_votos
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: fdce729a-7d7e-434a-b24a-304db052eb14
+		summarizeBy: none
+		sourceColumn: tiene_votos
+
+		annotation SummarizationSetBy = User
+
+	column tiene_finanzas
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 54aac60c-9b45-42c6-80df-43118876f680
+		summarizeBy: none
+		sourceColumn: tiene_finanzas
+
+		annotation SummarizationSetBy = User
+
+	column roi
+		dataType: double
+		formatString: 0.0\ %;-0.0\ %;0.0\ %
+		lineageTag: 92685ff7-c2dd-4820-ab60-d482c6d6875f
+		summarizeBy: none
+		sourceColumn: roi
+
+		annotation SummarizationSetBy = User
+
+	column rentabilidad
+		dataType: string
+		lineageTag: 0528ad7c-7e48-4f71-b59c-50fdd777311a
+		summarizeBy: none
+		sourceColumn: rentabilidad
+
+		annotation SummarizationSetBy = User
+
+	column es_destacado
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 74c60f7a-f238-4853-9f7a-cccdfb85bfac
+		summarizeBy: none
+		sourceColumn: es_destacado
+
+		annotation SummarizationSetBy = User
+
+	column periodo_estreno
+		dataType: string
+		lineageTag: 82fbaec6-cde8-4a65-b36c-c04625fcdac0
+		summarizeBy: none
+		sourceColumn: periodo_estreno
+
+		annotation SummarizationSetBy = User
+
+	column director
+		dataType: string
+		lineageTag: f4509a5b-8dfb-4947-9ad3-9ff3d57485f9
+		summarizeBy: none
+		sourceColumn: director
+
+		annotation SummarizationSetBy = User
+
+	column reparto
+		dataType: string
+		lineageTag: f8ead8fa-ae4b-4ae1-8df6-65cf556547b5
+		summarizeBy: none
+		sourceColumn: reparto
+
+		annotation SummarizationSetBy = User
+
+	column anio_incorporacion
+		dataType: int64
+		formatString: 0
+		lineageTag: 7dca81ab-4e0f-44f4-a5b3-50c6d2b0db62
+		summarizeBy: none
+		sourceColumn: anio_incorporacion
+
+		annotation SummarizationSetBy = User
+
+	column beneficio_usd
+		dataType: double
+		formatString: \$#,0;-\$#,0;\$#,0
+		lineageTag: 442e9e82-ef48-498f-96d1-0cf35355dbc6
+		summarizeBy: none
+		sourceColumn: beneficio_usd
+
+		annotation SummarizationSetBy = User
+
+	column es_rentable
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 4d599d0f-cfcf-4255-b050-2e41312c5cd8
+		summarizeBy: none
+		sourceColumn: es_rentable
+
+		annotation SummarizationSetBy = User
+
+	partition hechos_contenidos = m
+		mode: import
+		source =
+				let
+				    // Archivo generado por notebooks/Limpieza_de_datos_v2_ES.ipynb
+				    // Las reglas de limpieza (umbral USD 10.000, puntuación nula sin votos) ya vienen aplicadas
+				    Origen = fnLeerCsv("hechos_contenidos.csv"),
+				    Columnas = Table.SelectColumns(Origen, {
+				        "id_contenido", "id_origen", "tipo", "titulo", "director", "reparto", "descripcion",
+				        "anio_estreno", "periodo_estreno", "fecha_incorporacion", "anio_incorporacion", "codigo_idioma",
+				        "popularidad", "cantidad_votos", "tiene_votos", "puntuacion_promedio", "es_destacado",
+				        "presupuesto_usd", "ingresos_usd", "beneficio_usd", "roi", "es_rentable", "rentabilidad", "tiene_finanzas"
+				    }),
+				    Tipos = Table.TransformColumnTypes(Columnas, {
+				        {"id_contenido", Int64.Type}, {"id_origen", Int64.Type}, {"tipo", type text},
+				        {"titulo", type text}, {"director", type text}, {"reparto", type text}, {"descripcion", type text},
+				        {"anio_estreno", Int64.Type}, {"periodo_estreno", type text}, {"fecha_incorporacion", type date},
+				        {"anio_incorporacion", Int64.Type}, {"codigo_idioma", type text},
+				        {"popularidad", type number}, {"cantidad_votos", Int64.Type}, {"tiene_votos", Int64.Type},
+				        {"puntuacion_promedio", type number}, {"es_destacado", Int64.Type},
+				        {"presupuesto_usd", type number}, {"ingresos_usd", type number}, {"beneficio_usd", type number},
+				        {"roi", type number}, {"es_rentable", Int64.Type}, {"rentabilidad", type text},
+				        {"tiene_finanzas", Int64.Type}
+				    }, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

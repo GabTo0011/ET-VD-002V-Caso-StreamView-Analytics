@@ -1,0 +1,53 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "7cb4063c8a9c10c176ac",
+  "position": {
+    "x": 1027,
+    "y": 156,
+    "z": 21700,
+    "height": 78,
+    "width": 240,
+    "tabOrder": 21700
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "% Películas Rentables"
+                }
+              },
+              "queryRef": "_Medidas.% Películas Rentables",
+              "nativeQueryRef": "% Películas Rentables"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Indicador: porcentaje de películas con ingresos mayores al presupuesto'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

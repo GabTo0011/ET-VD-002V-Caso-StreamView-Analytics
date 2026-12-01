@@ -1,0 +1,53 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "819d7aac76b3f5aa6eab",
+  "position": {
+    "x": 310,
+    "y": 157.14285714285714,
+    "z": 12000,
+    "height": 78.888888888888886,
+    "width": 294.44444444444446,
+    "tabOrder": 12000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Género Mejor Valorado"
+                }
+              },
+              "queryRef": "_Medidas.Género Mejor Valorado",
+              "nativeQueryRef": "Género Mejor Valorado"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Indicador: género mejor valorado con al menos 100 títulos con votos'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

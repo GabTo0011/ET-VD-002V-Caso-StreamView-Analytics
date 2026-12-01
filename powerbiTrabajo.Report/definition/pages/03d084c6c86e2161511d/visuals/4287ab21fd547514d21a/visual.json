@@ -1,0 +1,164 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "4287ab21fd547514d21a",
+  "position": {
+    "x": 676.66666666666663,
+    "y": 260,
+    "z": 14000,
+    "height": 301.81818181818181,
+    "width": 523.63636363636363,
+    "tabOrder": 13000
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Columns": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "hechos_contenidos"
+                    }
+                  },
+                  "Property": "tipo"
+                }
+              },
+              "queryRef": "hechos_contenidos.tipo",
+              "nativeQueryRef": "tipo",
+              "active": true,
+              "displayName": "Tipo"
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Puntuación Promedio"
+                }
+              },
+              "queryRef": "_Medidas.Puntuación Promedio",
+              "nativeQueryRef": "Puntuación Promedio"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Puntuación Ponderada"
+                }
+              },
+              "queryRef": "_Medidas.Puntuación Ponderada",
+              "nativeQueryRef": "Puntuación Ponderada"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Votos Promedio por Título"
+                }
+              },
+              "queryRef": "_Medidas.Votos Promedio por Título",
+              "nativeQueryRef": "Votos Promedio por Título"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "% Sin Votos"
+                }
+              },
+              "queryRef": "_Medidas.% Sin Votos",
+              "nativeQueryRef": "% Sin Votos"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "% Destacados"
+                }
+              },
+              "queryRef": "_Medidas.% Destacados",
+              "nativeQueryRef": "% Destacados"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "values": [
+        {
+          "properties": {
+            "valuesOnRow": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Matriz que compara películas y series en puntuación, puntuación ponderada, votos por título, porcentaje sin votos y destacados'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Películas frente a series'"
+                }
+              }
+            },
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

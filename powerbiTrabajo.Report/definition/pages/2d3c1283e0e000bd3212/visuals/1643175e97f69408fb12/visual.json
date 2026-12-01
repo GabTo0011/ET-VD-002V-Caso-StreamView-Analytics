@@ -1,0 +1,52 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "1643175e97f69408fb12",
+  "position": {
+    "x": 641,
+    "y": 160,
+    "z": 22300,
+    "height": 56,
+    "width": 624,
+    "tabOrder": 22300
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Haz clic en un título de la tabla para ver su ficha a la derecha. Usa el rango de puntuación para encontrar títulos bien valorados con pocos votos.",
+                    "textStyle": {
+                      "fontSize": "11pt",
+                      "color": "#5B6075"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Instrucciones de uso del explorador'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,46 @@
+table dim_pais
+	lineageTag: 681f5f55-5092-4aa8-a00b-f97421b83364
+
+	column id_pais
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 312063d1-76b8-4e3b-be28-540dbeaf80bd
+		summarizeBy: none
+		sourceColumn: id_pais
+
+		annotation SummarizationSetBy = User
+
+	column pais
+		dataType: string
+		lineageTag: 1b2c1816-f355-4af3-9f80-0e1a4cbddc30
+		dataCategory: Country
+		summarizeBy: none
+		sourceColumn: pais
+
+		annotation SummarizationSetBy = User
+
+	column pais_original
+		dataType: string
+		isHidden
+		lineageTag: f76e170e-2def-4f17-8a96-011ec68aaca8
+		summarizeBy: none
+		sourceColumn: pais_original
+
+		annotation SummarizationSetBy = User
+
+	partition dim_pais = m
+		mode: import
+		source =
+				let
+				    Origen = fnLeerCsv("dim_pais.csv"),
+				    Tipos = Table.TransformColumnTypes(Origen, {
+				        {"id_pais", Int64.Type}, {"pais_original", type text}, {"pais", type text}
+				    }, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

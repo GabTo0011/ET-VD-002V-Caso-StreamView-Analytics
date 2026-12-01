@@ -1,0 +1,32 @@
+﻿variable,nombre_original,descripcion,tipo_dato
+id_contenido,—,Identificador único del contenido en el modelo,Entero
+id_origen,show_id,Identificador en la fuente original,Entero
+tipo,type,Película o Serie,Texto
+titulo,title,Título del contenido,Texto
+director,director,Director(es); 'Desconocido' si falta,Texto
+reparto,cast,Actores principales; 'Desconocido' si falta,Texto
+descripcion,description,Sinopsis,Texto
+anio_estreno,release_year,Año de estreno,Entero
+periodo_estreno,—,Tramo de años de estreno,Texto
+fecha_incorporacion,date_added,Fecha de incorporación al catálogo,Fecha
+anio_incorporacion,—,Año de incorporación,Entero
+codigo_idioma,language,Código ISO del idioma original (relación con dim_idioma),Texto
+duracion_min,duration,Duración en minutos (sin dato en la fuente para películas),Entero
+temporadas,duration,Número de temporadas (solo series),Entero
+rango_temporadas,—,Tramo de temporadas,Texto
+popularidad,popularity,"Índice de popularidad (sin unidad, escala de la fuente)",Decimal
+cantidad_votos,vote_count,Número de votos recibidos,Entero
+tiene_votos,—,1 si cantidad_votos > 0; 0 si no,Entero 1/0
+puntuacion_promedio,vote_average,Nota promedio 0-10; nula si no tiene votos,Decimal
+es_destacado,—,1 si puntuación >= 7 y al menos 50 votos,Entero 1/0
+presupuesto_usd,budget,Presupuesto en USD; nulo si la fuente trae menos de USD 10.000,Decimal
+ingresos_usd,revenue,Ingresos en USD; nulo si la fuente trae menos de USD 10.000,Decimal
+beneficio_usd,—,ingresos_usd - presupuesto_usd,Decimal
+roi,—,"(ingresos - presupuesto) / presupuesto, como fracción (1,5 = 150%)",Decimal
+es_rentable,—,1 si beneficio > 0; nulo sin datos financieros,Entero 1/0
+rentabilidad,—,Tramo de ROI: Pérdida / Moderada / Alta / Sin datos financieros,Texto
+tiene_finanzas,—,1 si tiene presupuesto e ingresos válidos (>= USD 10.000),Entero 1/0
+pais / pais_original,country,País de producción en español / nombre en la fuente,Texto
+genero / genero_original,genres,Género en español / nombre en la fuente,Texto
+genero_agrupado / id_genero_agrupado,—,Agrupación de géneros afines y su identificador de orden,Texto / Entero
+idioma / grupo_idioma,language,Idioma en español / principales + 'Otros idiomas',Texto

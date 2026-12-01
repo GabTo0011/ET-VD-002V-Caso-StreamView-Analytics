@@ -1,0 +1,6985 @@
+cultureInfo es-ES
+
+	linguisticMetadata =
+			{
+			  "Version": "4.1.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "entity__medida.puntuación_promedio": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Puntuación Promedio"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "puntuación promedio": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.popularidad_mediana": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Popularidad Mediana"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "popularidad mediana": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.votos_promedio_por_título": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Votos Promedio por Título"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "votos promedio por título": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.sin_votos": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "% Sin Votos"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "% sin votos": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "percentage sin voto": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "pct sin voto": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "hechos_contenido.tipo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "hechos_contenidos",
+			          "ConceptualProperty": "tipo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tipo": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "hechos_contenido.anio_estreno": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "hechos_contenidos",
+			          "ConceptualProperty": "anio_estreno"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "anio estreno": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "anio_estreno": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "Año de estreno": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Año": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "hechos_contenido.titulo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "hechos_contenidos",
+			          "ConceptualProperty": "titulo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "titulo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Película": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Título": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Buscar título": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "hechos_contenido.rentabilidad": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "hechos_contenidos",
+			          "ConceptualProperty": "rentabilidad"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "rentabilidad": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "hechos_contenido.puntuacion_promedio": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "hechos_contenidos",
+			          "ConceptualProperty": "puntuacion_promedio"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "puntuacion promedio": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "puntuacion_promedio": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "Puntuación (0–10)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Puntuación": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "hechos_contenido.cantidad_voto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "hechos_contenidos",
+			          "ConceptualProperty": "cantidad_votos"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "cantidad voto": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "cantidad_votos": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "Votos": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "hechos_contenido.popularidad": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "hechos_contenidos",
+			          "ConceptualProperty": "popularidad"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "popularidad": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.total_títulos": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Total Títulos"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "total títulos": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "aggregate título": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "overall título": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "Títulos": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.total_votos": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Total Votos"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "total votos": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "aggregate voto": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "overall voto": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "Votos": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.presupuesto_total": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Presupuesto Total"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "presupuesto total": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "presupuesto aggregate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "presupuesto overall": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "Presupuesto (USD)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.ingresos_totales": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Ingresos Totales"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ingresos totales": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Ingresos (USD)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.ROI_mediano": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "ROI Mediano"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ROI mediano": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ROI": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.ficha_géneros": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Ficha Géneros"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ficha géneros": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Géneros": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.puntuación_del_título": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Puntuación del Título"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "puntuación del título": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.promedio_de_sus_géneros": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Promedio de sus Géneros"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "promedio de sus géneros": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.ficha_descripción": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Ficha Descripción"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ficha descripción": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Sinopsis": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.promedio_de_su_tipo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Promedio de su Tipo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "promedio de su tipo": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Promedio del tipo": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.ficha_países": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Ficha Países"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ficha países": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Países": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "dim_pais.pais": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_pais",
+			          "ConceptualProperty": "pais"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "pais": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "country": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        },
+			        {
+			          "País": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ],
+			      "SemanticType": "Location"
+			    },
+			    "dim_idioma.idioma": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_idioma",
+			          "ConceptualProperty": "idioma"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "idioma": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_idioma.grupo_idioma": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_idioma",
+			          "ConceptualProperty": "grupo_idioma"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "grupo idioma": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "grupo_idioma": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "Idioma": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "metrica.metrica": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Metrica",
+			          "ConceptualProperty": "Metrica"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "metrica": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "metrica name": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Métrica": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ],
+			      "NameType": "Name"
+			    },
+			    "dim_genero.genero_agrupado": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_genero",
+			          "ConceptualProperty": "genero_agrupado"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "genero agrupado": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "genero_agrupado": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "Género": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "top_n.top_n": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Top N",
+			          "ConceptualProperty": "Top N"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "top n": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "n": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "best n": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "first n": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "leading n": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "maximum n": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "peak n": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "upper n": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "hechos_contenido": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "hechos_contenidos"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "hechos contenido": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "hecho contenido": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "hechos_contenidos": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "hechos_contenido.id_contenido": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "hechos_contenidos",
+			          "ConceptualProperty": "id_contenido"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "id contenido": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "id_contenido": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "identification contenido": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity contenido": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier contenido": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential contenido": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "hechos_contenido.id_origen": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "hechos_contenidos",
+			          "ConceptualProperty": "id_origen"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "id origen": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "id_origen": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "origen": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "identification origen": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity origen": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier origen": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential origen": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "hechos_contenido.fecha_incorporacion": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "hechos_contenidos",
+			          "ConceptualProperty": "fecha_incorporacion"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "fecha incorporacion": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "fecha_incorporacion": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "hechos_contenido.fecha_incorporacion.jerarquía_de_fecha": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "hechos_contenidos",
+			          "VariationSource": "fecha_incorporacion",
+			          "VariationSet": "Variación",
+			          "Hierarchy": "Jerarquía de fechas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "jerarquía de fecha": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "hechos_contenido.fecha_incorporacion.año": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "hechos_contenidos",
+			          "VariationSource": "fecha_incorporacion",
+			          "VariationSet": "Variación",
+			          "Hierarchy": "Jerarquía de fechas",
+			          "HierarchyLevel": "Año"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "año": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "fecha incorporacion año": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "hechos_contenido.fecha_incorporacion.trimestre": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "hechos_contenidos",
+			          "VariationSource": "fecha_incorporacion",
+			          "VariationSet": "Variación",
+			          "Hierarchy": "Jerarquía de fechas",
+			          "HierarchyLevel": "Trimestre"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "trimestre": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "fecha incorporacion trimestre": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "hechos_contenido.fecha_incorporacion.me": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "hechos_contenidos",
+			          "VariationSource": "fecha_incorporacion",
+			          "VariationSet": "Variación",
+			          "Hierarchy": "Jerarquía de fechas",
+			          "HierarchyLevel": "Mes"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "me": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "fecha incorporacion me": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "hechos_contenido.fecha_incorporacion.día": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "hechos_contenidos",
+			          "VariationSource": "fecha_incorporacion",
+			          "VariationSet": "Variación",
+			          "Hierarchy": "Jerarquía de fechas",
+			          "HierarchyLevel": "Día"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "día": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "fecha incorporacion día": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "hechos_contenido.codigo_idioma": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "hechos_contenidos",
+			          "ConceptualProperty": "codigo_idioma"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "codigo idioma": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "codigo_idioma": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "hechos_contenido.descripcion": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "hechos_contenidos",
+			          "ConceptualProperty": "descripcion"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "descripcion": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "hechos_contenido.presupuesto_usd": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "hechos_contenidos",
+			          "ConceptualProperty": "presupuesto_usd"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "presupuesto usd": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "presupuesto_usd": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "hechos_contenido.ingresos_usd": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "hechos_contenidos",
+			          "ConceptualProperty": "ingresos_usd"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ingresos usd": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ingreso usd": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "ingresos_usd": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "hechos_contenido.tiene_voto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "hechos_contenidos",
+			          "ConceptualProperty": "tiene_votos"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "tiene voto": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "tiene_votos": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "hechos_contenido.tiene_finanza": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "hechos_contenidos",
+			          "ConceptualProperty": "tiene_finanzas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "tiene finanza": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "tiene_finanzas": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "hechos_contenido.roi": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "hechos_contenidos",
+			          "ConceptualProperty": "roi"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "roi": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "hechos_contenido.es_destacado": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "hechos_contenidos",
+			          "ConceptualProperty": "es_destacado"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "es destacado": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "es_destacado": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "hechos_contenido.periodo_estreno": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "hechos_contenidos",
+			          "ConceptualProperty": "periodo_estreno"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "periodo estreno": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "periodo_estreno": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "hechos_contenido.director": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "hechos_contenidos",
+			          "ConceptualProperty": "director"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "director": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "manager": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "administrator": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "leader": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "executive": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "boss": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "principal": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "chief": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "instructor": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "counselor": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "counsellor": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        }
+			      ]
+			    },
+			    "hechos_contenido.reparto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "hechos_contenidos",
+			          "ConceptualProperty": "reparto"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "reparto": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "hechos_contenido.anio_incorporacion": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "hechos_contenidos",
+			          "ConceptualProperty": "anio_incorporacion"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "anio incorporacion": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "anio_incorporacion": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "hechos_contenido.beneficio_usd": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "hechos_contenidos",
+			          "ConceptualProperty": "beneficio_usd"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "beneficio usd": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "beneficio_usd": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "hechos_contenido.es_rentable": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "hechos_contenidos",
+			          "ConceptualProperty": "es_rentable"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "es rentable": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "es_rentable": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_genero": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_genero"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dim genero": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dim_genero": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_genero.id_genero": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_genero",
+			          "ConceptualProperty": "id_genero"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "id genero": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "id_genero": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "identification genero": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity genero": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier genero": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential genero": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "dim_genero.genero_original": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_genero",
+			          "ConceptualProperty": "genero_original"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "genero original": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "genero_original": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "genero archetype": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.451
+			          }
+			        },
+			        {
+			          "genero exemplar": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.451
+			          }
+			        },
+			        {
+			          "genero template": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.451
+			          }
+			        }
+			      ]
+			    },
+			    "dim_genero.genero": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_genero",
+			          "ConceptualProperty": "genero"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "genero": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dim_genero.es_clasificado": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_genero",
+			          "ConceptualProperty": "es_clasificado"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "es clasificado": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "es_clasificado": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_genero.id_genero_agrupado": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_genero",
+			          "ConceptualProperty": "id_genero_agrupado"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "id genero agrupado": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "id_genero_agrupado": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "identification genero agrupado": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "identity genero agrupado": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "identifier genero agrupado": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "credential genero agrupado": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "puente_genero": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "puente_genero"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "puente genero": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "puente_genero": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "puente_genero.id_contenido": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "puente_genero",
+			          "ConceptualProperty": "id_contenido"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "id contenido": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "id_contenido": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "identification contenido": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity contenido": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier contenido": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential contenido": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "puente_genero.id_genero": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "puente_genero",
+			          "ConceptualProperty": "id_genero"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "id genero": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "id_genero": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "identification genero": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity genero": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier genero": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential genero": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "dim_pais": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_pais"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dim pais": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dim_pais": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_pais.id_pais": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_pais",
+			          "ConceptualProperty": "id_pais"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "id pais": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "id_pais": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "identification pais": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity pais": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier pais": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential pais": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "dim_pais.pais_original": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_pais",
+			          "ConceptualProperty": "pais_original"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "pais original": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "pais_original": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "pais archetype": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.451
+			          }
+			        },
+			        {
+			          "pais exemplar": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.451
+			          }
+			        },
+			        {
+			          "pais template": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.451
+			          }
+			        }
+			      ]
+			    },
+			    "puente_pais": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "puente_pais"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "puente pais": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "puente_pais": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "puente_pais.id_contenido": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "puente_pais",
+			          "ConceptualProperty": "id_contenido"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "id contenido": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "id_contenido": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "identification contenido": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity contenido": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier contenido": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential contenido": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "puente_pais.id_pais": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "puente_pais",
+			          "ConceptualProperty": "id_pais"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "id pais": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "id_pais": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "identification pais": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity pais": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier pais": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential pais": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "dim_idioma": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_idioma"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dim idioma": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dim_idioma": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_idioma.codigo_idioma": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_idioma",
+			          "ConceptualProperty": "codigo_idioma"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "codigo idioma": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "codigo_idioma": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "_medida": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.películas": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Películas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "películas": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.series": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Series"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "series": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "succession": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "progression": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "sequence": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "run": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "chain": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "string": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "cycle": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.películas1": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "% Películas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "% películas": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "percentage película": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "pct película": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.títulos_con_votos": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Títulos con Votos"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "títulos con votos": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.títulos_sin_votos": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Títulos sin Votos"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "títulos sin votos": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.idiomas": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Idiomas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "idiomas": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.países_con_contenido": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Países con Contenido"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "países con contenido": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.contenido_en_inglés": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "% Contenido en Inglés"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "% contenido en inglés": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "percentage contenido en inglé": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "pct contenido en inglé": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.puntuación_ponderada": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Puntuación Ponderada"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "puntuación ponderada": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.títulos_destacados": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Títulos Destacados"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "títulos destacados": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.destacados": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "% Destacados"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "% destacados": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "percentage destacado": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "pct destacado": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.popularidad_promedio": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Popularidad Promedio"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "popularidad promedio": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.películas_con_finanzas": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Películas con Finanzas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "películas con finanzas": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.ROI_agregado": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "ROI Agregado"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ROI agregado": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.películas_rentables": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "% Películas Rentables"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "% películas rentables": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "percentage película rentable": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "pct película rentable": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.brecha_puntuación_series_vs_películas": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Brecha Puntuación Series vs Películas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "brecha puntuación series vs películas": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.ratio_votos_película_vs_serie": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Ratio Votos Película vs Serie"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ratio votos película vs serie": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.top_n_valor": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Top N Valor"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "top n valor": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "valor": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "n valor": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "best n valor": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "first n valor": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "leading n valor": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "maximum n valor": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "peak n valor": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "upper n valor": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "top n courage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "top n bravery": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "top n heroism": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "top n fearlessness": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.ranking_género": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Ranking Género"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ranking género": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.género_líder": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Género Líder"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "género líder": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.género_mejor_valorado": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Género Mejor Valorado"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "género mejor valorado": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.país_líder": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "País Líder"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "país líder": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.idioma_líder_no_inglés": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Idioma Líder no Inglés"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "idioma líder no inglés": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "idioma líder number inglé": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.texto_filtros": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Texto Filtros"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "texto filtros": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.hallazgo_puntuación": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Hallazgo Puntuación"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "hallazgo puntuación": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.hallazgo_engagement": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Hallazgo Engagement"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "hallazgo engagement": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "hallazgo appointment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "hallazgo assignation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "hallazgo commitment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "hallazgo arrangement": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "hallazgo meeting": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "hallazgo rendezvous": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "hallazgo visit": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "hallazgo tryst": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "hallazgo situation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "hallazgo employment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.hallazgo_sin_votos": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Hallazgo Sin Votos"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "hallazgo sin votos": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.color_barra_género": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Color Barra Género"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "color barra género": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.color_puntuación": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Color Puntuación"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "color puntuación": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.ficha_título": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Ficha Título"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ficha título": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.ficha_subtítulo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Ficha Subtítulo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ficha subtítulo": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.mostrar_en_top_n": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Mostrar en Top N"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mostrar en top n": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "mostrar en best n": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "mostrar en first n": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "mostrar en leading n": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "mostrar en maximum n": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "mostrar en peak n": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "mostrar en upper n": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.nota_cobertura_financiera": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Nota Cobertura Financiera"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nota cobertura financiera": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.nota_muestra_puntuación": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Nota Muestra Puntuación"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nota muestra puntuación": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.presupuesto_mil_m_USD": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Presupuesto (mil M USD)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "presupuesto (mil m USD)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "presupuesto": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.ingresos_mil_m_USD": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Ingresos (mil M USD)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ingresos (mil m USD)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ingresos": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.ranking_país": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Ranking País"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ranking país": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.mostrar_país_top_10": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Mostrar País Top 10"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mostrar país top 10": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "mostrar país best 10": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "mostrar país first 10": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "mostrar país leading 10": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "mostrar país maximum 10": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "mostrar país peak 10": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "mostrar país upper 10": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.ranking_ingresos": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Ranking Ingresos"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ranking ingresos": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.mostrar_top_10_ingresos": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Mostrar Top 10 Ingresos"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mostrar top 10 ingresos": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "mostrar best 10 ingreso": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "mostrar first 10 ingreso": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "mostrar leading 10 ingreso": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "mostrar maximum 10 ingreso": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "mostrar peak 10 ingreso": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "mostrar upper 10 ingreso": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        }
+			      ]
+			    },
+			    "top_n": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Top N"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "top n": {
+			            "State": "Generated",
+			            "Weight": 0.87
+			          }
+			        },
+			        {
+			          "n": {
+			            "State": "Generated",
+			            "Weight": 0.8439
+			          }
+			        },
+			        {
+			          "best n": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "first n": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "leading n": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "maximum n": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "peak n": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "upper n": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "top_n.valor_de_top_n": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Top N",
+			          "ConceptualProperty": "Valor de Top N"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "valor de top n": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "valor de best n": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "valor de first n": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "valor de leading n": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "valor de maximum n": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "valor de peak n": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "valor de upper n": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        }
+			      ]
+			    },
+			    "metrica": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Metrica"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "metrica": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "metrica.metrica_campos": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Metrica",
+			          "ConceptualProperty": "Metrica Campos"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "metrica campos": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "metrica.metrica_orden": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Metrica",
+			          "ConceptualProperty": "Metrica Orden"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "metrica orden": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    }
+			  },
+			  "Relationships": {
+			    "top_n_has_valor_de_top_n": {
+			      "Binding": {
+			        "ConceptualEntity": "Top N"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "top_n": {
+			          "Target": {
+			            "Entity": "top_n"
+			          }
+			        },
+			        "top_n.valor_de_top_n": {
+			          "Target": {
+			            "Entity": "top_n.valor_de_top_n"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "top_n"
+			            },
+			            "Object": {
+			              "Role": "top_n.valor_de_top_n"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "top_Ns_have_valor_de_top_n"
+			        }
+			      ]
+			    },
+			    "entity__medida_has_mostrar_top_10_ingresos": {
+			      "Binding": {
+			        "ConceptualEntity": "_Medidas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "entity__medida": {
+			          "Target": {
+			            "Entity": "entity__medida"
+			          }
+			        },
+			        "entity__medida.mostrar_top_10_ingresos": {
+			          "Target": {
+			            "Entity": "entity__medida.mostrar_top_10_ingresos"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "entity__medida"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.mostrar_top_10_ingresos"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "Phrasing_medidas_have_mostrar_top_10_ingresos"
+			        }
+			      ]
+			    },
+			    "entity__medida_has_ranking_ingresos": {
+			      "Binding": {
+			        "ConceptualEntity": "_Medidas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "entity__medida": {
+			          "Target": {
+			            "Entity": "entity__medida"
+			          }
+			        },
+			        "entity__medida.ranking_ingresos": {
+			          "Target": {
+			            "Entity": "entity__medida.ranking_ingresos"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "entity__medida"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.ranking_ingresos"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "Phrasing_medidas_have_ranking_ingresos"
+			        }
+			      ]
+			    },
+			    "entity__medida_has_mostrar_país_top_10": {
+			      "Binding": {
+			        "ConceptualEntity": "_Medidas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "entity__medida": {
+			          "Target": {
+			            "Entity": "entity__medida"
+			          }
+			        },
+			        "entity__medida.mostrar_país_top_10": {
+			          "Target": {
+			            "Entity": "entity__medida.mostrar_país_top_10"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "entity__medida"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.mostrar_país_top_10"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "Phrasing_medidas_have_mostrar_país_top_10"
+			        }
+			      ]
+			    },
+			    "entity__medida_has_ranking_país": {
+			      "Binding": {
+			        "ConceptualEntity": "_Medidas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "entity__medida": {
+			          "Target": {
+			            "Entity": "entity__medida"
+			          }
+			        },
+			        "entity__medida.ranking_país": {
+			          "Target": {
+			            "Entity": "entity__medida.ranking_país"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "entity__medida"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.ranking_país"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "Phrasing_medidas_have_ranking_país"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_entity__medida_ingresos_mil_m_USD": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "entity__medida.ingresos_mil_m_USD": {
+			          "Target": {
+			            "Entity": "entity__medida.ingresos_mil_m_USD"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.ingresos_mil_m_USD"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_ingresos_mil_m_USD"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_entity__medida_presupuesto_mil_m_USD": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "entity__medida.presupuesto_mil_m_USD": {
+			          "Target": {
+			            "Entity": "entity__medida.presupuesto_mil_m_USD"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.presupuesto_mil_m_USD"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_presupuesto_mil_m_USD"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_entity__medida_nota_muestra_puntuación": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "entity__medida.nota_muestra_puntuación": {
+			          "Target": {
+			            "Entity": "entity__medida.nota_muestra_puntuación"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.nota_muestra_puntuación"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_nota_muestra_puntuación"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_entity__medida_nota_cobertura_financiera": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "entity__medida.nota_cobertura_financiera": {
+			          "Target": {
+			            "Entity": "entity__medida.nota_cobertura_financiera"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.nota_cobertura_financiera"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_nota_cobertura_financiera"
+			        }
+			      ]
+			    },
+			    "entity__medida_has_mostrar_en_top_n": {
+			      "Binding": {
+			        "ConceptualEntity": "_Medidas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "entity__medida": {
+			          "Target": {
+			            "Entity": "entity__medida"
+			          }
+			        },
+			        "entity__medida.mostrar_en_top_n": {
+			          "Target": {
+			            "Entity": "entity__medida.mostrar_en_top_n"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "entity__medida"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.mostrar_en_top_n"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "Phrasing_medidas_have_mostrar_en_top_n"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_entity__medida_ficha_subtítulo": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "entity__medida.ficha_subtítulo": {
+			          "Target": {
+			            "Entity": "entity__medida.ficha_subtítulo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.ficha_subtítulo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_ficha_subtítulo"
+			        }
+			      ]
+			    },
+			    "dim_idioma_has_entity__medida_ficha_subtítulo": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_idioma"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_idioma": {
+			          "Target": {
+			            "Entity": "dim_idioma"
+			          }
+			        },
+			        "entity__medida.ficha_subtítulo": {
+			          "Target": {
+			            "Entity": "entity__medida.ficha_subtítulo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_idioma"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.ficha_subtítulo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_idiomas_have_ficha_subtítulo"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_entity__medida_ficha_título": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "entity__medida.ficha_título": {
+			          "Target": {
+			            "Entity": "entity__medida.ficha_título"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.ficha_título"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_ficha_título"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_entity__medida_color_puntuación": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "entity__medida.color_puntuación": {
+			          "Target": {
+			            "Entity": "entity__medida.color_puntuación"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.color_puntuación"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_color_puntuación"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_entity__medida_color_barra_género": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "entity__medida.color_barra_género": {
+			          "Target": {
+			            "Entity": "entity__medida.color_barra_género"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.color_barra_género"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_color_barra_género"
+			        }
+			      ]
+			    },
+			    "dim_genero_has_entity__medida_color_barra_género": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_genero"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_genero": {
+			          "Target": {
+			            "Entity": "dim_genero"
+			          }
+			        },
+			        "entity__medida.color_barra_género": {
+			          "Target": {
+			            "Entity": "entity__medida.color_barra_género"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_genero"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.color_barra_género"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_generos_have_color_barra_género"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_entity__medida_hallazgo_sin_votos": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "entity__medida.hallazgo_sin_votos": {
+			          "Target": {
+			            "Entity": "entity__medida.hallazgo_sin_votos"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.hallazgo_sin_votos"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_hallazgo_sin_votos"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_entity__medida_hallazgo_engagement": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "entity__medida.hallazgo_engagement": {
+			          "Target": {
+			            "Entity": "entity__medida.hallazgo_engagement"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.hallazgo_engagement"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_hallazgo_engagement"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_entity__medida_hallazgo_puntuación": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "entity__medida.hallazgo_puntuación": {
+			          "Target": {
+			            "Entity": "entity__medida.hallazgo_puntuación"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.hallazgo_puntuación"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_hallazgo_puntuación"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_entity__medida_texto_filtros": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "entity__medida.texto_filtros": {
+			          "Target": {
+			            "Entity": "entity__medida.texto_filtros"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.texto_filtros"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_texto_filtros"
+			        }
+			      ]
+			    },
+			    "dim_genero_has_entity__medida_texto_filtros": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_genero"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_genero": {
+			          "Target": {
+			            "Entity": "dim_genero"
+			          }
+			        },
+			        "entity__medida.texto_filtros": {
+			          "Target": {
+			            "Entity": "entity__medida.texto_filtros"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_genero"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.texto_filtros"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_generos_have_texto_filtros"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_entity__medida_idioma_líder_no_inglés": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "entity__medida.idioma_líder_no_inglés": {
+			          "Target": {
+			            "Entity": "entity__medida.idioma_líder_no_inglés"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.idioma_líder_no_inglés"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_idioma_líder_no_inglés"
+			        }
+			      ]
+			    },
+			    "dim_idioma_has_entity__medida_idioma_líder_no_inglés": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_idioma"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_idioma": {
+			          "Target": {
+			            "Entity": "dim_idioma"
+			          }
+			        },
+			        "entity__medida.idioma_líder_no_inglés": {
+			          "Target": {
+			            "Entity": "entity__medida.idioma_líder_no_inglés"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_idioma"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.idioma_líder_no_inglés"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_idiomas_have_idioma_líder_no_inglés"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_entity__medida_país_líder": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "entity__medida.país_líder": {
+			          "Target": {
+			            "Entity": "entity__medida.país_líder"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.país_líder"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_país_líder"
+			        }
+			      ]
+			    },
+			    "dim_pais_has_entity__medida_país_líder": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_pais"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_pais": {
+			          "Target": {
+			            "Entity": "dim_pais"
+			          }
+			        },
+			        "entity__medida.país_líder": {
+			          "Target": {
+			            "Entity": "entity__medida.país_líder"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pais"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.país_líder"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_paises_have_país_líder"
+			        }
+			      ]
+			    },
+			    "entity__medida_has_género_mejor_valorado": {
+			      "Binding": {
+			        "ConceptualEntity": "_Medidas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "entity__medida": {
+			          "Target": {
+			            "Entity": "entity__medida"
+			          }
+			        },
+			        "entity__medida.género_mejor_valorado": {
+			          "Target": {
+			            "Entity": "entity__medida.género_mejor_valorado"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "entity__medida"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.género_mejor_valorado"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "Phrasing_medidas_have_género_mejor_valorado"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_entity__medida_género_líder": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "entity__medida.género_líder": {
+			          "Target": {
+			            "Entity": "entity__medida.género_líder"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.género_líder"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_género_líder"
+			        }
+			      ]
+			    },
+			    "dim_genero_has_entity__medida_género_líder": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_genero"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_genero": {
+			          "Target": {
+			            "Entity": "dim_genero"
+			          }
+			        },
+			        "entity__medida.género_líder": {
+			          "Target": {
+			            "Entity": "entity__medida.género_líder"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_genero"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.género_líder"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_generos_have_género_líder"
+			        }
+			      ]
+			    },
+			    "entity__medida_has_ranking_género": {
+			      "Binding": {
+			        "ConceptualEntity": "_Medidas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "entity__medida": {
+			          "Target": {
+			            "Entity": "entity__medida"
+			          }
+			        },
+			        "entity__medida.ranking_género": {
+			          "Target": {
+			            "Entity": "entity__medida.ranking_género"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "entity__medida"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.ranking_género"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "Phrasing_medidas_have_ranking_género"
+			        }
+			      ]
+			    },
+			    "top_n_has_entity__medida_top_n_valor": {
+			      "Binding": {
+			        "ConceptualEntity": "Top N"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "top_n": {
+			          "Target": {
+			            "Entity": "top_n"
+			          }
+			        },
+			        "entity__medida.top_n_valor": {
+			          "Target": {
+			            "Entity": "entity__medida.top_n_valor"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "top_n"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.top_n_valor"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "top_Ns_have_top_n_valor"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_entity__medida_ratio_votos_película_vs_serie": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "entity__medida.ratio_votos_película_vs_serie": {
+			          "Target": {
+			            "Entity": "entity__medida.ratio_votos_película_vs_serie"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.ratio_votos_película_vs_serie"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_ratio_votos_película_vs_serie"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_entity__medida_brecha_puntuación_series_vs_películas": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "entity__medida.brecha_puntuación_series_vs_películas": {
+			          "Target": {
+			            "Entity": "entity__medida.brecha_puntuación_series_vs_películas"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.brecha_puntuación_series_vs_películas"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_brecha_puntuación_series_vs_películas"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_entity__medida_películas_rentables": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "entity__medida.películas_rentables": {
+			          "Target": {
+			            "Entity": "entity__medida.películas_rentables"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.películas_rentables"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have__películas_rentables"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_entity__medida_ROI_agregado": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "entity__medida.ROI_agregado": {
+			          "Target": {
+			            "Entity": "entity__medida.ROI_agregado"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.ROI_agregado"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_ROI_agregado"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_entity__medida_películas_con_finanzas": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "entity__medida.películas_con_finanzas": {
+			          "Target": {
+			            "Entity": "entity__medida.películas_con_finanzas"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.películas_con_finanzas"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_películas_con_finanzas"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_entity__medida_popularidad_promedio": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "entity__medida.popularidad_promedio": {
+			          "Target": {
+			            "Entity": "entity__medida.popularidad_promedio"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.popularidad_promedio"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_popularidad_promedio"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_entity__medida_destacados": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "entity__medida.destacados": {
+			          "Target": {
+			            "Entity": "entity__medida.destacados"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.destacados"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have__destacados"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_entity__medida_títulos_destacados": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "entity__medida.títulos_destacados": {
+			          "Target": {
+			            "Entity": "entity__medida.títulos_destacados"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.títulos_destacados"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_títulos_destacados"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_entity__medida_puntuación_ponderada": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "entity__medida.puntuación_ponderada": {
+			          "Target": {
+			            "Entity": "entity__medida.puntuación_ponderada"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.puntuación_ponderada"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_puntuación_ponderada"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_entity__medida_contenido_en_inglés": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "entity__medida.contenido_en_inglés": {
+			          "Target": {
+			            "Entity": "entity__medida.contenido_en_inglés"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.contenido_en_inglés"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have__contenido_en_inglés"
+			        }
+			      ]
+			    },
+			    "puente_pais_has_entity__medida_países_con_contenido": {
+			      "Binding": {
+			        "ConceptualEntity": "puente_pais"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "puente_pais": {
+			          "Target": {
+			            "Entity": "puente_pais"
+			          }
+			        },
+			        "entity__medida.países_con_contenido": {
+			          "Target": {
+			            "Entity": "entity__medida.países_con_contenido"
+			          }
+			        }
+			      }
+			    },
+			    "hechos_contenido_has_entity__medida_idiomas": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "entity__medida.idiomas": {
+			          "Target": {
+			            "Entity": "entity__medida.idiomas"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.idiomas"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_idiomas"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_entity__medida_títulos_sin_votos": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "entity__medida.títulos_sin_votos": {
+			          "Target": {
+			            "Entity": "entity__medida.títulos_sin_votos"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.títulos_sin_votos"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_títulos_sin_votos"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_entity__medida_títulos_con_votos": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "entity__medida.títulos_con_votos": {
+			          "Target": {
+			            "Entity": "entity__medida.títulos_con_votos"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.títulos_con_votos"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_títulos_con_votos"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_entity__medida_películas1": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "entity__medida.películas1": {
+			          "Target": {
+			            "Entity": "entity__medida.películas1"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.películas1"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have__películas"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_entity__medida_series": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "entity__medida.series": {
+			          "Target": {
+			            "Entity": "entity__medida.series"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.series"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_series"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_entity__medida_películas": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "entity__medida.películas": {
+			          "Target": {
+			            "Entity": "entity__medida.películas"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.películas"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_películas"
+			        }
+			      ]
+			    },
+			    "dim_genero_has_genero": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_genero"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_genero": {
+			          "Target": {
+			            "Entity": "dim_genero"
+			          }
+			        },
+			        "dim_genero.genero": {
+			          "Target": {
+			            "Entity": "dim_genero.genero"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_genero"
+			            },
+			            "Object": {
+			              "Role": "dim_genero.genero"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_generos_have_generos"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_beneficio_usd": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "hechos_contenido.beneficio_usd": {
+			          "Target": {
+			            "Entity": "hechos_contenido.beneficio_usd"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "hechos_contenido.beneficio_usd"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_beneficio_usd"
+			        },
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Adjectives": [
+			              {
+			                "expensive": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Antonyms": [
+			              {
+			                "cheap": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "hechos_contenido.beneficio_usd"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "beneficio_usd_indicates_how_expensive_hechos_contenidos_are"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_anio_incorporacion": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "hechos_contenido.anio_incorporacion": {
+			          "Target": {
+			            "Entity": "hechos_contenido.anio_incorporacion"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "hechos_contenido.anio_incorporacion"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_anio_incorporacions"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_reparto": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "hechos_contenido.reparto": {
+			          "Target": {
+			            "Entity": "hechos_contenido.reparto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "hechos_contenido.reparto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_repartos"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_director": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "hechos_contenido.director": {
+			          "Target": {
+			            "Entity": "hechos_contenido.director"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "hechos_contenido.director"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_directors"
+			        },
+			        {
+			          "Verb": {
+			            "Subject": {
+			              "Role": "hechos_contenido.director"
+			            },
+			            "Verbs": [
+			              {
+			                "direct": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "hechos_contenido"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.75,
+			          "ID": "directors_direct_hechos_contenidos"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido.director"
+			            },
+			            "Object": {
+			              "Role": "hechos_contenido"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "directors_have_hechos_contenidos"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_periodo_estreno": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "hechos_contenido.periodo_estreno": {
+			          "Target": {
+			            "Entity": "hechos_contenido.periodo_estreno"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "hechos_contenido.periodo_estreno"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_periodo_estrenos"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_roi": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "hechos_contenido.roi": {
+			          "Target": {
+			            "Entity": "hechos_contenido.roi"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "hechos_contenido.roi"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_rois"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_ingresos_usd": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "hechos_contenido.ingresos_usd": {
+			          "Target": {
+			            "Entity": "hechos_contenido.ingresos_usd"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "hechos_contenido.ingresos_usd"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_ingresos_usd"
+			        },
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Adjectives": [
+			              {
+			                "expensive": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Antonyms": [
+			              {
+			                "cheap": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "hechos_contenido.ingresos_usd"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ingresos_usd_indicates_how_expensive_hechos_contenidos_are"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_presupuesto_usd": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "hechos_contenido.presupuesto_usd": {
+			          "Target": {
+			            "Entity": "hechos_contenido.presupuesto_usd"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "hechos_contenido.presupuesto_usd"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_presupuesto_usd"
+			        },
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Adjectives": [
+			              {
+			                "expensive": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Antonyms": [
+			              {
+			                "cheap": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "hechos_contenido.presupuesto_usd"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "presupuesto_usd_indicates_how_expensive_hechos_contenidos_are"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_descripcion": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "hechos_contenido.descripcion": {
+			          "Target": {
+			            "Entity": "hechos_contenido.descripcion"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "hechos_contenido.descripcion"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_descripcions"
+			        }
+			      ]
+			    },
+			    "top_n_has_top_n": {
+			      "Binding": {
+			        "ConceptualEntity": "Top N"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "top_n": {
+			          "Target": {
+			            "Entity": "top_n"
+			          }
+			        },
+			        "top_n.top_n": {
+			          "Target": {
+			            "Entity": "top_n.top_n"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "top_n"
+			            },
+			            "Object": {
+			              "Role": "top_n.top_n"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "top_Ns_have_top_Ns"
+			        }
+			      ]
+			    },
+			    "dim_genero_has_genero_agrupado": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_genero"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_genero": {
+			          "Target": {
+			            "Entity": "dim_genero"
+			          }
+			        },
+			        "dim_genero.genero_agrupado": {
+			          "Target": {
+			            "Entity": "dim_genero.genero_agrupado"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_genero"
+			            },
+			            "Object": {
+			              "Role": "dim_genero.genero_agrupado"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_generos_have_genero_agrupados"
+			        }
+			      ]
+			    },
+			    "metrica_has_metrica": {
+			      "Binding": {
+			        "ConceptualEntity": "Metrica"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "metrica": {
+			          "Target": {
+			            "Entity": "metrica"
+			          }
+			        },
+			        "metrica.metrica": {
+			          "Target": {
+			            "Entity": "metrica.metrica"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "metrica"
+			            },
+			            "Object": {
+			              "Role": "metrica.metrica"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "metricas_have_metricas"
+			        },
+			        {
+			          "Name": {
+			            "Subject": {
+			              "Role": "metrica"
+			            },
+			            "Name": {
+			              "Role": "metrica.metrica"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "metricas_are_names_IDs_of_metricas"
+			        }
+			      ]
+			    },
+			    "dim_idioma_has_grupo_idioma": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_idioma"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_idioma": {
+			          "Target": {
+			            "Entity": "dim_idioma"
+			          }
+			        },
+			        "dim_idioma.grupo_idioma": {
+			          "Target": {
+			            "Entity": "dim_idioma.grupo_idioma"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_idioma"
+			            },
+			            "Object": {
+			              "Role": "dim_idioma.grupo_idioma"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_idiomas_have_grupo_idiomas"
+			        }
+			      ]
+			    },
+			    "dim_idioma_has_idioma": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_idioma"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_idioma": {
+			          "Target": {
+			            "Entity": "dim_idioma"
+			          }
+			        },
+			        "dim_idioma.idioma": {
+			          "Target": {
+			            "Entity": "dim_idioma.idioma"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_idioma"
+			            },
+			            "Object": {
+			              "Role": "dim_idioma.idioma"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_idiomas_have_idiomas"
+			        }
+			      ]
+			    },
+			    "dim_pais_has_pais": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_pais"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_pais": {
+			          "Target": {
+			            "Entity": "dim_pais"
+			          }
+			        },
+			        "dim_pais.pais": {
+			          "Target": {
+			            "Entity": "dim_pais.pais"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pais"
+			            },
+			            "Object": {
+			              "Role": "dim_pais.pais"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_paises_have_paises"
+			        }
+			      ]
+			    },
+			    "puente_pais_has_entity__medida_ficha_países": {
+			      "Binding": {
+			        "ConceptualEntity": "puente_pais"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "puente_pais": {
+			          "Target": {
+			            "Entity": "puente_pais"
+			          }
+			        },
+			        "entity__medida.ficha_países": {
+			          "Target": {
+			            "Entity": "entity__medida.ficha_países"
+			          }
+			        }
+			      }
+			    },
+			    "hechos_contenido_has_entity__medida_ficha_países": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "entity__medida.ficha_países": {
+			          "Target": {
+			            "Entity": "entity__medida.ficha_países"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.ficha_países"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_ficha_países"
+			        }
+			      ]
+			    },
+			    "dim_pais_has_entity__medida_ficha_países": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_pais"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_pais": {
+			          "Target": {
+			            "Entity": "dim_pais"
+			          }
+			        },
+			        "entity__medida.ficha_países": {
+			          "Target": {
+			            "Entity": "entity__medida.ficha_países"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_pais"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.ficha_países"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_paises_have_ficha_países"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_entity__medida_promedio_de_su_tipo": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "entity__medida.promedio_de_su_tipo": {
+			          "Target": {
+			            "Entity": "entity__medida.promedio_de_su_tipo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.promedio_de_su_tipo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_promedio_de_su_tipo"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_entity__medida_ficha_descripción": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "entity__medida.ficha_descripción": {
+			          "Target": {
+			            "Entity": "entity__medida.ficha_descripción"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.ficha_descripción"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_ficha_descripción"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_entity__medida_promedio_de_sus_géneros": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "entity__medida.promedio_de_sus_géneros": {
+			          "Target": {
+			            "Entity": "entity__medida.promedio_de_sus_géneros"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.promedio_de_sus_géneros"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_promedio_de_sus_géneros"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_entity__medida_puntuación_del_título": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "entity__medida.puntuación_del_título": {
+			          "Target": {
+			            "Entity": "entity__medida.puntuación_del_título"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.puntuación_del_título"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_puntuación_del_título"
+			        }
+			      ]
+			    },
+			    "puente_genero_has_entity__medida_ficha_géneros": {
+			      "Binding": {
+			        "ConceptualEntity": "puente_genero"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "puente_genero": {
+			          "Target": {
+			            "Entity": "puente_genero"
+			          }
+			        },
+			        "entity__medida.ficha_géneros": {
+			          "Target": {
+			            "Entity": "entity__medida.ficha_géneros"
+			          }
+			        }
+			      }
+			    },
+			    "hechos_contenido_has_entity__medida_ficha_géneros": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "entity__medida.ficha_géneros": {
+			          "Target": {
+			            "Entity": "entity__medida.ficha_géneros"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.ficha_géneros"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_ficha_géneros"
+			        }
+			      ]
+			    },
+			    "dim_genero_has_entity__medida_ficha_géneros": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_genero"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_genero": {
+			          "Target": {
+			            "Entity": "dim_genero"
+			          }
+			        },
+			        "entity__medida.ficha_géneros": {
+			          "Target": {
+			            "Entity": "entity__medida.ficha_géneros"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_genero"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.ficha_géneros"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_generos_have_ficha_géneros"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_entity__medida_ROI_mediano": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "entity__medida.ROI_mediano": {
+			          "Target": {
+			            "Entity": "entity__medida.ROI_mediano"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.ROI_mediano"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_ROI_mediano"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_entity__medida_ingresos_totales": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "entity__medida.ingresos_totales": {
+			          "Target": {
+			            "Entity": "entity__medida.ingresos_totales"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.ingresos_totales"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_ingresos_totales"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_entity__medida_presupuesto_total": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "entity__medida.presupuesto_total": {
+			          "Target": {
+			            "Entity": "entity__medida.presupuesto_total"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.presupuesto_total"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_presupuesto_total"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_entity__medida_total_votos": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "entity__medida.total_votos": {
+			          "Target": {
+			            "Entity": "entity__medida.total_votos"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.total_votos"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_total_votos"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_entity__medida_total_títulos": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "entity__medida.total_títulos": {
+			          "Target": {
+			            "Entity": "entity__medida.total_títulos"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.total_títulos"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_total_títulos"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_popularidad": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "hechos_contenido.popularidad": {
+			          "Target": {
+			            "Entity": "hechos_contenido.popularidad"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "hechos_contenido.popularidad"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_popularidads"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_cantidad_voto": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "hechos_contenido.cantidad_voto": {
+			          "Target": {
+			            "Entity": "hechos_contenido.cantidad_voto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "hechos_contenido.cantidad_voto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_cantidad_votos"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_puntuacion_promedio": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "hechos_contenido.puntuacion_promedio": {
+			          "Target": {
+			            "Entity": "hechos_contenido.puntuacion_promedio"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "hechos_contenido.puntuacion_promedio"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_puntuacion_promedios"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_rentabilidad": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "hechos_contenido.rentabilidad": {
+			          "Target": {
+			            "Entity": "hechos_contenido.rentabilidad"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "hechos_contenido.rentabilidad"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_rentabilidads"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_titulo": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "hechos_contenido.titulo": {
+			          "Target": {
+			            "Entity": "hechos_contenido.titulo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "hechos_contenido.titulo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_titulos"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_anio_estreno": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "hechos_contenido.anio_estreno": {
+			          "Target": {
+			            "Entity": "hechos_contenido.anio_estreno"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "hechos_contenido.anio_estreno"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_anio_estrenos"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_tipo": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "hechos_contenido.tipo": {
+			          "Target": {
+			            "Entity": "hechos_contenido.tipo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "hechos_contenido.tipo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_tipos"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_entity__medida_sin_votos": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "entity__medida.sin_votos": {
+			          "Target": {
+			            "Entity": "entity__medida.sin_votos"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.sin_votos"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have__sin_votos"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_entity__medida_votos_promedio_por_título": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "entity__medida.votos_promedio_por_título": {
+			          "Target": {
+			            "Entity": "entity__medida.votos_promedio_por_título"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.votos_promedio_por_título"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_votos_promedio_por_título"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_entity__medida_popularidad_mediana": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "entity__medida.popularidad_mediana": {
+			          "Target": {
+			            "Entity": "entity__medida.popularidad_mediana"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.popularidad_mediana"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_popularidad_mediana"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_entity__medida_puntuación_promedio": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "entity__medida.puntuación_promedio": {
+			          "Target": {
+			            "Entity": "entity__medida.puntuación_promedio"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.puntuación_promedio"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_puntuación_promedio"
+			        }
+			      ]
+			    },
+			    "dim_pais_in_pais": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_pais"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_pais": {
+			          "Target": {
+			            "Entity": "dim_pais"
+			          }
+			        },
+			        "dim_pais.pais": {
+			          "Target": {
+			            "Entity": "dim_pais.pais"
+			          }
+			        }
+			      },
+			      "SemanticSlots": {
+			        "Where": {
+			          "Role": "dim_pais.pais"
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "dim_pais"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "dim_pais.pais"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_paises_are_in_paises"
+			        }
+			      ]
+			    },
+			    "hechos_contenido_has_dim_idioma": {
+			      "Binding": {
+			        "ConceptualEntity": "hechos_contenidos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        },
+			        "dim_idioma": {
+			          "Target": {
+			            "Entity": "dim_idioma"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "hechos_contenido"
+			            },
+			            "Object": {
+			              "Role": "dim_idioma"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hechos_contenidos_have_dim_idiomas"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_idioma"
+			            },
+			            "Object": {
+			              "Role": "hechos_contenido"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_idiomas_have_hechos_contenidos"
+			        }
+			      ]
+			    },
+			    "puente_genero_has_hechos_contenido": {
+			      "Binding": {
+			        "ConceptualEntity": "puente_genero"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "puente_genero": {
+			          "Target": {
+			            "Entity": "puente_genero"
+			          }
+			        },
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        }
+			      }
+			    },
+			    "puente_genero_has_dim_genero": {
+			      "Binding": {
+			        "ConceptualEntity": "puente_genero"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "puente_genero": {
+			          "Target": {
+			            "Entity": "puente_genero"
+			          }
+			        },
+			        "dim_genero": {
+			          "Target": {
+			            "Entity": "dim_genero"
+			          }
+			        }
+			      }
+			    },
+			    "puente_pais_has_hechos_contenido": {
+			      "Binding": {
+			        "ConceptualEntity": "puente_pais"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "puente_pais": {
+			          "Target": {
+			            "Entity": "puente_pais"
+			          }
+			        },
+			        "hechos_contenido": {
+			          "Target": {
+			            "Entity": "hechos_contenido"
+			          }
+			        }
+			      }
+			    },
+			    "puente_pais_has_dim_pais": {
+			      "Binding": {
+			        "ConceptualEntity": "puente_pais"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "puente_pais": {
+			          "Target": {
+			            "Entity": "puente_pais"
+			          }
+			        },
+			        "dim_pais": {
+			          "Target": {
+			            "Entity": "dim_pais"
+			          }
+			        }
+			      }
+			    }
+			  },
+			  "Agents": {
+			    "Internal": {
+			      "Version": "1.1.0"
+			    }
+			  }
+			}
+		contentType: json
+

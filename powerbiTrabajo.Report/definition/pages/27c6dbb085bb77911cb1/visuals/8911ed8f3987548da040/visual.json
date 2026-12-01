@@ -1,0 +1,53 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "8911ed8f3987548da040",
+  "position": {
+    "x": 265,
+    "y": 156,
+    "z": 21400,
+    "height": 78,
+    "width": 240,
+    "tabOrder": 21400
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Presupuesto (mil M USD)"
+                }
+              },
+              "queryRef": "_Medidas.Presupuesto (mil M USD)",
+              "nativeQueryRef": "Presupuesto (mil M USD)"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Indicador: presupuesto total en miles de millones de dólares'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

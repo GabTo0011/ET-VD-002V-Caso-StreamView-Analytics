@@ -1,0 +1,36 @@
+table puente_pais
+	lineageTag: 0e5b386c-87d3-4e56-8d76-c6de029b45f9
+
+	column id_contenido
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 2ff42681-6698-4692-accb-28d0a04fccff
+		summarizeBy: none
+		sourceColumn: id_contenido
+
+		annotation SummarizationSetBy = User
+
+	column id_pais
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 0a35d34c-db0d-4620-88ca-8162a6a3758f
+		summarizeBy: none
+		sourceColumn: id_pais
+
+		annotation SummarizationSetBy = User
+
+	partition puente_pais = m
+		mode: import
+		source =
+				let
+				    Origen = fnLeerCsv("puente_pais.csv"),
+				    Tipos = Table.TransformColumnTypes(Origen, {{"id_contenido", Int64.Type}, {"id_pais", Int64.Type}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,142 @@
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+
+# ==========================================
+# SISTEMAS OPERATIVOS
+# ==========================================
+
+# --- macOS ---
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon\r
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.Trashes
+*.icloud
+
+# --- Windows ---
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.lnk
+*.cab
+*.msi
+*.msm
+*.msp
+*.lnk
+[Dd]ownloads/
+$RECYCLE.BIN/
+System Volume Information/
+
+# --- Linux / Ubuntu ---
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ==========================================
+# EDITORES DE CÓDIGO E IDEs
+# ==========================================
+
+# --- Visual Studio Code ---
+.vscode/
+!.vscode/extensions.json
+*.code-workspace
+.history/
+
+# --- JetBrains (WebStorm, IntelliJ, PyCharm, etc.) ---
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# --- Xcode (Apple) ---
+# Archivos específicos de usuario (posiciones de ventanas, pestañas abiertas)
+xcuserdata/
+*.xcuserdata
+
+# Datos de construcción y logs de Xcode
+DerivedData/
+.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings
+.xcodeproj/project.xcworkspace/
+!.xcodeproj/project.pbxproj
+!.xcodeproj/xcshareddata/
+
+# Archivos del sistema macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
+
+# ==========================================
+# ARCHIVOS TEMPORALES Y LOGS GENERALES
+# ==========================================
+*.log
+*.log.*
+*.sublime-project
+*.sublime-workspace
+.env
+.env.local
+.env.*.local
+
+# Env virtuales
+.venv/
+venv/
+env/
+ENV/
+pyenv/
+
+# Archivos de caché y optimización de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Distribución y empaquetamiento
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Jupyter Notebook (Archivos temporales)
+.ipynb_checkpoints
+
+
+
+# Datos locales
+data/*.csv
+# Ignorar los CSV de datos por defecto
+data/**/*.csv
+
+# Permitir los datos procesados necesarios para Power BI
+!data/processed/peliculas_procesadas.csv
+!data/processed/series_procesadas.csv
+!data/processed/kpis_catalogo.csv
+!data/processed/*.csv
+
+# Entorno y archivos temporales
+*.py[cod]
+.ipynb_checkpoints/

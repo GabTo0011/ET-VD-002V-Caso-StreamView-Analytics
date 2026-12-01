@@ -1,0 +1,30 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "03d084c6c86e2161511d",
+  "displayName": "Resumen",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280,
+  "pageBinding": {
+    "name": "9276bb6eb5a64cd67e45",
+    "type": "Default",
+    "parameters": []
+  },
+  "visualInteractions": [
+    {
+      "source": "4287ab21fd547514d21a",
+      "target": "7e51d83321ae74b10acc",
+      "type": "NoFilter"
+    },
+    {
+      "source": "4287ab21fd547514d21a",
+      "target": "498f087fb22cdc6733b7",
+      "type": "DataFilter"
+    },
+    {
+      "source": "7e51d83321ae74b10acc",
+      "target": "4287ab21fd547514d21a",
+      "type": "NoFilter"
+    }
+  ]
+}

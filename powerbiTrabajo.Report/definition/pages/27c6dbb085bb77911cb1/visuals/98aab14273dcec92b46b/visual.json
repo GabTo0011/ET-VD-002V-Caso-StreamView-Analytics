@@ -1,0 +1,53 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "98aab14273dcec92b46b",
+  "position": {
+    "x": 519,
+    "y": 156,
+    "z": 21500,
+    "height": 78,
+    "width": 240,
+    "tabOrder": 21500
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Ingresos (mil M USD)"
+                }
+              },
+              "queryRef": "_Medidas.Ingresos (mil M USD)",
+              "nativeQueryRef": "Ingresos (mil M USD)"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Indicador: ingresos totales en miles de millones de dólares'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,26 @@
+expression fnLeerCsv =
+		let
+		    Origen = (archivo as text) as table =>
+		let
+		    Origen = Csv.Document(
+		        File.Contents(RutaProyecto & "\data\processed\" & archivo),
+		        [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]
+		    ),
+		    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true])
+		in
+		    Encabezados
+		in
+		    Origen
+	lineageTag: 962862c9-416c-4133-ac82-b17477ab1f13
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Function
+
+expression RutaProyecto = "C:\Users\nayen\Documents\Trabajo_Visualizacion" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 9a3b53dd-3342-44ce-926f-4913e2e9fc37
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Text
+

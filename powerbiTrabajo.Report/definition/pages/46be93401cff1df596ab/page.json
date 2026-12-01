@@ -1,0 +1,30 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "46be93401cff1df596ab",
+  "displayName": "Géneros",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280,
+  "pageBinding": {
+    "name": "6752ae11e383adb9d0d5",
+    "type": "Default",
+    "parameters": []
+  },
+  "visualInteractions": [
+    {
+      "source": "b379777bd225f56b3344",
+      "target": "c5419888d8b580de6eed",
+      "type": "NoFilter"
+    },
+    {
+      "source": "b379777bd225f56b3344",
+      "target": "5335b36cf3a56e7479ae",
+      "type": "DataFilter"
+    },
+    {
+      "source": "c5419888d8b580de6eed",
+      "target": "b379777bd225f56b3344",
+      "type": "NoFilter"
+    }
+  ]
+}

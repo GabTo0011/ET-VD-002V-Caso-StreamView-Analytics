@@ -1,0 +1,53 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "f48c1d4f2e91ed539312",
+  "position": {
+    "x": 956,
+    "y": 156,
+    "z": 20600,
+    "height": 78,
+    "width": 300,
+    "tabOrder": 20600
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Idioma Líder no Inglés"
+                }
+              },
+              "queryRef": "_Medidas.Idioma Líder no Inglés",
+              "nativeQueryRef": "Idioma Líder no Inglés"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Indicador: idioma con más títulos después del inglés'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

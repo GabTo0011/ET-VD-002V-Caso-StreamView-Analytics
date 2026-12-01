@@ -1,0 +1,75 @@
+table dim_genero
+	lineageTag: f2f3b687-0329-422b-b401-04579f1a9150
+
+	column id_genero
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: be42d2da-2e79-47ec-960d-89c859630f7a
+		summarizeBy: none
+		sourceColumn: id_genero
+
+		annotation SummarizationSetBy = User
+
+	column genero_original
+		dataType: string
+		isHidden
+		lineageTag: 55a4fead-2c70-4b7f-9006-5638c5723dac
+		summarizeBy: none
+		sourceColumn: genero_original
+
+		annotation SummarizationSetBy = User
+
+	column genero
+		dataType: string
+		lineageTag: 9d27e4d0-a5ac-416a-bd5e-217b35258f0b
+		summarizeBy: none
+		sourceColumn: genero
+
+		annotation SummarizationSetBy = User
+
+	column genero_agrupado
+		dataType: string
+		lineageTag: 3412491e-f129-4bcb-abe1-3f593e469e06
+		summarizeBy: none
+		sourceColumn: genero_agrupado
+		sortByColumn: id_genero_agrupado
+
+		annotation SummarizationSetBy = User
+
+	column es_clasificado
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 6161efb2-137a-43b1-8160-bb788b5acad9
+		summarizeBy: none
+		sourceColumn: es_clasificado
+
+		annotation SummarizationSetBy = User
+
+	column id_genero_agrupado
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 84174379-9800-4bfe-b008-03b2c7f2b3ae
+		summarizeBy: none
+		sourceColumn: id_genero_agrupado
+
+		annotation SummarizationSetBy = User
+
+	partition dim_genero = m
+		mode: import
+		source =
+				let
+				    Origen = fnLeerCsv("dim_genero.csv"),
+				    Tipos = Table.TransformColumnTypes(Origen, {
+				        {"id_genero", Int64.Type}, {"genero_original", type text}, {"genero", type text},
+				        {"genero_agrupado", type text}, {"es_clasificado", Int64.Type}, {"id_genero_agrupado", Int64.Type}
+				    }, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

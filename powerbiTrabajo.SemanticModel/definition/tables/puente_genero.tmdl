@@ -1,0 +1,36 @@
+table puente_genero
+	lineageTag: b141c97a-43ee-456f-90ef-cf34b141afaf
+
+	column id_contenido
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 0b8e5be7-6f96-4918-859e-16f26b22b2b4
+		summarizeBy: none
+		sourceColumn: id_contenido
+
+		annotation SummarizationSetBy = User
+
+	column id_genero
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 64be3ea9-9ccb-4b95-821a-7b2e664d83f3
+		summarizeBy: none
+		sourceColumn: id_genero
+
+		annotation SummarizationSetBy = User
+
+	partition puente_genero = m
+		mode: import
+		source =
+				let
+				    Origen = fnLeerCsv("puente_genero.csv"),
+				    Tipos = Table.TransformColumnTypes(Origen, {{"id_contenido", Int64.Type}, {"id_genero", Int64.Type}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+
