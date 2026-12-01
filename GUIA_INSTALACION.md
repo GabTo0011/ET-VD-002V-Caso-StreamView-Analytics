@@ -18,13 +18,14 @@ Esta carpeta contiene el proyecto completo: datos limpios en español, el notebo
 Debe quedar así:
 
 ```
-Trabajo_Visualizacion\
+ET-VD-002V-Caso-StreamView-Analytics\
 ├── data\processed\        ← los CSV que lee Power BI
 ├── data\raw\              ← los CSV originales
 ├── notebooks\
 ├── powerbiTrabajo.pbip    ← ESTE es el archivo que se abre
 ├── powerbiTrabajo.Report\
 ├── powerbiTrabajo.SemanticModel\
+├── StreamView_Analytics_EFT.pptx
 ├── GUIA_INSTALACION.md
 └── README.md
 ```
@@ -38,7 +39,7 @@ Trabajo_Visualizacion\
 ## 4. Indicar dónde están los datos (paso obligatorio)
 
 1. *Inicio > Transformar datos > Editar parámetros*.
-2. En **RutaProyecto** escribe la ruta de la carpeta donde descomprimiste, **sin barra al final**. Ejemplo: `C:\StreamView\Trabajo_Visualizacion`
+2. En **RutaProyecto** escribe la ruta de la carpeta donde descomprimiste, **sin barra al final**. Ejemplo: `C:\StreamView\ET-VD-002V-Caso-StreamView-Analytics`
 3. Acepta y, si aparece, presiona **Aplicar cambios**.
 
 Tip: para copiar la ruta exacta, abre la carpeta en el Explorador de Windows, haz clic en la barra de direcciones y copia.

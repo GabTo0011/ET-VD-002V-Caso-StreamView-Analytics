@@ -7,13 +7,14 @@ Proyecto de Visualización de Datos (ADY1104, sección 002V). Integra la limpiez
 ## Estructura
 
 ```text
-Trabajo_Visualizacion/
+ET-VD-002V-Caso-StreamView-Analytics/
 ├── data/
 │   ├── raw/                         # CSV originales de películas y series
 │   └── processed/                   # Salida del notebook: lo que lee Power BI
 ├── notebooks/
 │   └── Limpieza_de_datos_v2_ES.ipynb
 ├── powerbiTrabajo.pbip              # Abrir con Power BI Desktop
+├── StreamView_Analytics_EFT.pptx    # Presentación PPT
 ├── powerbiTrabajo.Report/           # Páginas y visuales (formato PBIR)
 ├── powerbiTrabajo.SemanticModel/    # Modelo, consultas y medidas DAX (formato TMDL)
 └── README.md
@@ -22,7 +23,7 @@ Trabajo_Visualizacion/
 ## Cómo ejecutarlo
 
 1. **Datos.** Los archivos de `data/processed/` ya vienen generados. Para regenerarlos, ejecutar `notebooks/Limpieza_de_datos_v2_ES.ipynb` (requiere Python 3.9+ con `pandas` y `numpy`).
-2. **Ruta del proyecto.** Abrir `powerbiTrabajo.pbip` en Power BI Desktop. En *Transformar datos > Parámetros*, poner en `RutaProyecto` la ruta de esta carpeta, por ejemplo `C:\Users\dani\Documents\Trabajo_Visualizacion`.
+2. **Ruta del proyecto.** Abrir `powerbiTrabajo.pbip` en Power BI Desktop. En *Transformar datos > Parámetros*, poner en `RutaProyecto` la ruta de esta carpeta, por ejemplo `C:\Users\dani\Documents\ET-VD-002V-Caso-StreamView-Analytics`.
 3. **Actualizar.** *Inicio > Actualizar*. Valores esperados sin filtros: 31.991 títulos, puntuación promedio 6,63, ROI agregado 192,4 % y ROI mediano 72,0 %.
 
 ## Modelo de datos
